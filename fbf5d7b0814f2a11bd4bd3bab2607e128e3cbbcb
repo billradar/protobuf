@@ -16,6 +16,24 @@
       "message": "If there is no way to ignore this file, can you rename it instead of deleting it to avoid future merge conflicts?",
       "revId": "fbf5d7b0814f2a11bd4bd3bab2607e128e3cbbcb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3aa79e25_4227629d",
+        "filename": ".gitmodules",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1338311
+      },
+      "writtenOn": "2021-09-24T19:58:20Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "4498542d_60857a18",
+      "revId": "fbf5d7b0814f2a11bd4bd3bab2607e128e3cbbcb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
