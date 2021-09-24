@@ -1,0 +1,8 @@
+<<<<<<< HEAD   (ca15ad Merge "Merge 3.11.4 into emu-master-dev" into emu-master-dev)
+=======
+source 'https://rubygems.org'
+
+gemspec
+
+gem "irb", "~> 1.1", "< 1.2.0" if RUBY_VERSION < "2.5"
+>>>>>>> BRANCH (c4e0de Add two new generation options around objc prefix usage.)
