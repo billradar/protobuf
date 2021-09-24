@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "88472d78_885f7a37",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1338311
+      },
+      "writtenOn": "2021-09-24T21:28:58Z",
+      "side": 1,
+      "message": "Deleted submodule\u0027s paths also that are in .gitmodules file.",
+      "revId": "502feeef69907281c998288a1076e4435373a6f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
