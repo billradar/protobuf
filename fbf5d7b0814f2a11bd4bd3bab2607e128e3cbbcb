@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4498542d_60857a18",
+        "filename": ".gitmodules",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2021-09-24T19:51:13Z",
+      "side": 0,
+      "message": "If there is no way to ignore this file, can you rename it instead of deleting it to avoid future merge conflicts?",
+      "revId": "fbf5d7b0814f2a11bd4bd3bab2607e128e3cbbcb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
