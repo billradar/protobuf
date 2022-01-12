@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a1991661_b95c6f95",
+        "filename": "METADATA",
+        "patchSetId": 4
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-01-12T01:49:57Z",
+      "side": 1,
+      "message": "typo\n\n(i *really* wish we had a presubmit check that METADATA files can be parsed by the proto in tools/external_updater. you\u0027d think the lawyers who started the whole METADATA thing might have cared that they were actually meaningful! i can probably write the missing bit of python, but don\u0027t know how to configure that across the whole tree though... +samccone)",
+      "range": {
+        "startLine": 19,
+        "startChar": 2,
+        "endLine": 19,
+        "endChar": 10
+      },
+      "revId": "4909e60f49fc155f729afa44f073ae5abe2f778d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
