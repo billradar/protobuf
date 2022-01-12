@@ -70,6 +70,24 @@
       "parentUuid": "c76a14d7_1ae1e8eb",
       "revId": "84edb26314f2e2b458c79ec1a26e51d64652f514",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ea68ef7_6edf85da",
+        "filename": "METADATA",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-01-12T02:24:22Z",
+      "side": 1,
+      "message": "ah, but then it\u0027s careful to not use this in a comparison with a \"fixed in\" tag and say \"wildcard says \u0027yes\u0027!\" --- wildcard in that context means \"don\u0027t know; please ask a human\"?",
+      "parentUuid": "8e048dc9_82791c00",
+      "revId": "84edb26314f2e2b458c79ec1a26e51d64652f514",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
