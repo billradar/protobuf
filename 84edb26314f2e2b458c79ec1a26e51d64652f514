@@ -88,6 +88,24 @@
       "parentUuid": "8e048dc9_82791c00",
       "revId": "84edb26314f2e2b458c79ec1a26e51d64652f514",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7043c893_38a00081",
+        "filename": "METADATA",
+        "patchSetId": 3
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1682889
+      },
+      "writtenOn": "2022-01-20T22:13:43Z",
+      "side": 1,
+      "message": "As it happens, there is a CPE registered for version 3.9.1: https://nvd.nist.gov/products/cpe/detail/860502?namingFormat\u003d2.3\u0026orderBy\u003dCPEURI\u0026keyword\u003dcpe%3A2.3%3Aa%3Agoogle%3Aprotobuf\u0026status\u003dFINAL.  But even if there weren\u0027t, I see no problem with writing in a CPE that doesn\u0027t (yet) exist, as long as you\u0027re careful to follow the version format of existing CPEs.\n\nMaria is correct that without a CPE, we can\u0027t do vulnerability monitoring at all because we don\u0027t know what to look for [*].  However, if I understand them correctly, Elliott\u0027s concerns are well-founded.  Using \"-\" (the CPE spec\u0027s wildcard) for the version means that you will receive a notification for any CVE affecting any version of cpe:/a:google:protobuf.  (Details at go/metadata-cpe internally.)\n\n[*] This may change at some point in the future \n(we\u0027ll provide plenty of warning) as we improve the tools and use other sources of vulnerability information, but for now, no CPE means no monitoring.",
+      "parentUuid": "0ea68ef7_6edf85da",
+      "revId": "84edb26314f2e2b458c79ec1a26e51d64652f514",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
