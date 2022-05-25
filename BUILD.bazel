@@ -1,0 +1,79 @@
+# Copyright (C) 2022 The Android Open Source Project
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#      http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
+# This BUILD.bazel file is a handcrafted addition to the one generated
+# from Android.bp. The BUILD file in this folder is unused, it's from
+# the protocol-buffers github repo.
+package(default_visibility = ["//visibility:public"])
+load("//build/bazel/rules/python:py_proto.bzl", "py_proto_library")
+
+filegroup(
+    name = "placeholder-to-import-BUILD.bazel",
+    srcs = [],
+)
+
+py_library(
+    name = "libprotobuf-python",
+    srcs = glob(["python/google/**/*.py"]) + [":libprotobuf-python-copy-protos"],
+    imports = ["python"],
+    deps = ["//external/python/six:py-six"],
+)
+
+# Copy protobufs to the python/ folder. They must be in the same folder
+# as other source files in the same package, adding more folders to
+# the PYTHONPATH won't help because the interpreter stops once it sees
+# the first folder matching the package name of an import.
+genrule(
+    name = "libprotobuf-python-copy-protos",
+    srcs = [":libprotobuf-python-proto-gen"],
+    outs = [
+        "python/google/protobuf/descriptor_pb2.py",
+        "python/google/protobuf/any_pb2.py",
+        "python/google/protobuf/source_context_pb2.py",
+        "python/google/protobuf/type_pb2.py",
+        "python/google/protobuf/compiler/plugin_pb2.py",
+        "python/google/protobuf/api_pb2.py",
+        "python/google/protobuf/duration_pb2.py",
+        "python/google/protobuf/empty_pb2.py",
+        "python/google/protobuf/field_mask_pb2.py",
+        "python/google/protobuf/struct_pb2.py",
+        "python/google/protobuf/timestamp_pb2.py",
+        "python/google/protobuf/wrappers_pb2.py",
+    ],
+    cmd = "cp -rf $(BINDIR)/external/protobuf/_virtual_imports/libprotobuf-python-proto/google $(BINDIR)/external/protobuf/python/"
+)
+
+py_proto_library(
+    name = "libprotobuf-python-proto-gen",
+    deps = [":libprotobuf-python-proto"],
+)
+
+proto_library(
+    name = "libprotobuf-python-proto",
+    srcs = [
+        "src/google/protobuf/descriptor.proto",
+        "src/google/protobuf/any.proto",
+        "src/google/protobuf/source_context.proto",
+        "src/google/protobuf/type.proto",
+        "src/google/protobuf/compiler/plugin.proto",
+        "src/google/protobuf/api.proto",
+        "src/google/protobuf/duration.proto",
+        "src/google/protobuf/empty.proto",
+        "src/google/protobuf/field_mask.proto",
+        "src/google/protobuf/struct.proto",
+        "src/google/protobuf/timestamp.proto",
+        "src/google/protobuf/wrappers.proto",
+    ],
+    strip_import_prefix = "src",
+)
