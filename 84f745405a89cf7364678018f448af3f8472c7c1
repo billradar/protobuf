@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fe71cb1d_72f8b57b",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2022-05-27T18:06:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4c93789a_9716cc0b",
+      "range": {
+        "startLine": 54,
+        "startChar": 11,
+        "endLine": 54,
+        "endChar": 44
+      },
+      "revId": "84f745405a89cf7364678018f448af3f8472c7c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1ef1dfe2_c2d32d30",
@@ -47,6 +71,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b82a8a5_9dac7342",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2022-05-27T18:06:57Z",
+      "side": 1,
+      "message": "In order to use a handcrafted BUILD file along with a bp2build generated one, you need to have at least one soong module that is bp2build allowlisted in the Android.bp file have `bazel_module: { label: \"//some/label\", },`. In theory I could make this module be libprotobuf-python, but I didn\u0027t do that initially because I think it means we will need a mixed builds handler for python libraries if a non-bp2build\u0027d python module depends on libprotobuf-python.\n\nIf we make the change to use `Android.bazel` as the name for `BUILD` files like was discussed in the chat recently, we could just automatically pull in these files without needing extra configuration in the form of `bazel_module: { label }` or `Bp2buildKeepExistingBuildFile`.",
+      "parentUuid": "1ef1dfe2_c2d32d30",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 0
+      },
+      "revId": "84f745405a89cf7364678018f448af3f8472c7c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ceed36d6_5bc85f5b",
@@ -60,6 +108,30 @@
       "writtenOn": "2022-05-27T01:17:18Z",
       "side": 1,
       "message": "extract this list and use list comprehension to customize the extension between libprotobuf-python-copy-protos and libprotobuf-python-proto",
+      "range": {
+        "startLine": 41,
+        "startChar": 8,
+        "endLine": 52,
+        "endChar": 49
+      },
+      "revId": "84f745405a89cf7364678018f448af3f8472c7c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae41367d_bd59244b",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2022-05-27T18:06:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ceed36d6_5bc85f5b",
       "range": {
         "startLine": 41,
         "startChar": 8,
