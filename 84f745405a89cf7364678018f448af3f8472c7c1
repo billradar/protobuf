@@ -97,6 +97,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "891a65df_f273fbd2",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1514900
+      },
+      "writtenOn": "2022-05-27T18:26:12Z",
+      "side": 1,
+      "message": "Yeah I understand that, which is why you need the filegroup module in the Android.bp file. But I don\u0027t recall that bp2build does any validation to check if the destination target is in the handcrafted BUILD.bazel file, which is why I asked if this was necessary for the handcrafted/generated file concatenation to work.",
+      "parentUuid": "5b82a8a5_9dac7342",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 0
+      },
+      "revId": "84f745405a89cf7364678018f448af3f8472c7c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ceed36d6_5bc85f5b",
         "filename": "BUILD.bazel",
         "patchSetId": 3
