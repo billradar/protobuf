@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c93789a_9716cc0b",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 54,
+      "author": {
+        "id": 1514900
+      },
+      "writtenOn": "2022-05-27T01:17:18Z",
+      "side": 1,
+      "message": "given that the soong module namespace is global, consider putting a string unique to this directory/package in the name.",
+      "range": {
+        "startLine": 54,
+        "startChar": 11,
+        "endLine": 54,
+        "endChar": 44
+      },
+      "revId": "84f745405a89cf7364678018f448af3f8472c7c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ceed36d6_5bc85f5b",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1514900
+      },
+      "writtenOn": "2022-05-27T01:17:18Z",
+      "side": 1,
+      "message": "extract this list and use list comprehension to customize the extension between libprotobuf-python-copy-protos and libprotobuf-python-proto",
+      "range": {
+        "startLine": 41,
+        "startChar": 8,
+        "endLine": 52,
+        "endChar": 49
+      },
+      "revId": "84f745405a89cf7364678018f448af3f8472c7c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
