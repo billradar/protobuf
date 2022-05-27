@@ -143,6 +143,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfa708b8_9961c1d5",
+        "filename": "BUILD.bazel",
+        "patchSetId": 3
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2022-05-27T22:53:08Z",
+      "side": 1,
+      "message": "Turns out that doesn\u0027t work in mixed builds: `no such target \u0027//external/protobuf:external-protobuf-placeholder-to-import-BUILD.bazel\u0027: target \u0027external-protobuf-placeholder-to-import-BUILD.bazel\u0027 not declared in package \u0027external/protobuf\u0027 defined by /ssd/aosp-mast\ner/out/soong/workspace/external/protobuf/BUILD.bazel and referenced by \u0027@soong_i\nnjection//mixed_builds:linux_x86_64\u0027`",
+      "parentUuid": "77fe62ba_c1b0ae79",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 25,
+        "endChar": 0
+      },
+      "revId": "84f745405a89cf7364678018f448af3f8472c7c1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ceed36d6_5bc85f5b",
