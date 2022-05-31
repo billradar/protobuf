@@ -16,6 +16,24 @@
       "message": "Should fix ",
       "revId": "a68a676040ee3a3f53f073f50d41ed78d009cab4",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b8e167ad_be11878e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2022-05-31T19:22:27Z",
+      "side": 1,
+      "message": "This is about the license warning. Reached out to Bob about it. I\u0027ll address it in a followup cl, the issue was already present in other source files here anyways.",
+      "parentUuid": "7664f926_85f74e6a",
+      "revId": "a68a676040ee3a3f53f073f50d41ed78d009cab4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
