@@ -8,7 +8,11 @@
   </parent>
   <groupId>com.google.protobuf</groupId>
   <artifactId>protoc</artifactId>
+<<<<<<< HEAD   (e31624 Merge "Snap for 8733927 from 64930e52bfab382bf12e0a1f9ee60a0)
   <version>3.9.1</version>
+=======
+  <version>3.20.1</version>
+>>>>>>> BRANCH (fb6f8d Merge pull request #10225 from deannagarcia/3.20.x)
   <packaging>pom</packaging>
   <name>Protobuf Compiler</name>
   <description>
@@ -19,7 +23,7 @@
   <url>https://developers.google.com/protocol-buffers/</url>
   <licenses>
     <license>
-      <name>3-Clause BSD License</name>
+      <name>BSD-3-Clause</name>
       <url>https://opensource.org/licenses/BSD-3-Clause</url>
       <distribution>repo</distribution>
     </license>
@@ -71,8 +75,12 @@
                   <type>exe</type>
                 </artifact>
                 <artifact>
-                  <file>${basedir}/target/osx/x86_32/protoc.exe</file>
-                  <classifier>osx-x86_32</classifier>
+                  <!-- Reuse a compatible osx-x86_64 version until binary
+                       support for osx-aarch_64 is added. TODO: use
+                       <file>${basedir}/target/osx/aarch_64/protoc.exe</file>
+                       -->
+                  <file>${basedir}/target/osx/x86_64/protoc.exe</file>
+                  <classifier>osx-aarch_64</classifier>
                   <type>exe</type>
                 </artifact>
                 <artifact>
@@ -83,6 +91,11 @@
                 <artifact>
                   <file>${basedir}/target/linux/ppcle_64/protoc.exe</file>
                   <classifier>linux-ppcle_64</classifier>
+                  <type>exe</type>
+	  	</artifact>
+                <artifact>
+                  <file>${basedir}/target/linux/s390_64/protoc.exe</file>
+                  <classifier>linux-s390_64</classifier>
                   <type>exe</type>
                 </artifact>
               </artifacts>

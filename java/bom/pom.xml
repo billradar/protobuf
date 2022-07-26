@@ -4,7 +4,11 @@
 
   <groupId>com.google.protobuf</groupId>
   <artifactId>protobuf-bom</artifactId>
+<<<<<<< HEAD   (e31624 Merge "Snap for 8733927 from 64930e52bfab382bf12e0a1f9ee60a0)
   <version>3.9.1</version>
+=======
+  <version>3.20.1</version>
+>>>>>>> BRANCH (fb6f8d Merge pull request #10225 from deannagarcia/3.20.x)
   <packaging>pom</packaging>
 
   <name>Protocol Buffers [BOM]</name>
@@ -29,8 +33,8 @@
 
   <licenses>
     <license>
-      <name>The Apache License, Version 2.0</name>
-      <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
+      <name>BSD-3-Clause</name>
+      <url>https://opensource.org/licenses/BSD-3-Clause</url>
     </license>
   </licenses>
 

@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (e31624 Merge "Snap for 8733927 from 64930e52bfab382bf12e0a1f9ee60a0)
 <?php
 
 require_once('generated/NoNamespaceEnum.php');
@@ -1507,3 +1508,5 @@ class GeneratedClassTest extends TestBase
         $m->setOptionalString($values[0]);
     }
 }
+=======
+>>>>>>> BRANCH (fb6f8d Merge pull request #10225 from deannagarcia/3.20.x)

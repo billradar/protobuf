@@ -30,6 +30,7 @@
 
 # Copyright 2007 Google Inc. All Rights Reserved.
 
+<<<<<<< HEAD   (e31624 Merge "Snap for 8733927 from 64930e52bfab382bf12e0a1f9ee60a0)
 __version__ = '3.9.1'
 
 if __name__ != '__main__':
@@ -37,3 +38,6 @@ if __name__ != '__main__':
     __import__('pkg_resources').declare_namespace(__name__)
   except ImportError:
     __path__ = __import__('pkgutil').extend_path(__path__, __name__)
+=======
+__version__ = '3.20.1'
+>>>>>>> BRANCH (fb6f8d Merge pull request #10225 from deannagarcia/3.20.x)
