@@ -30,7 +30,11 @@
 
 # Copyright 2007 Google Inc. All Rights Reserved.
 
+<<<<<<< HEAD   (64930e Merge "Add handcrafted libprotobuf-python BUILD.bazel file" )
 __version__ = '3.9.1'
+=======
+__version__ = '3.10.1'
+>>>>>>> BRANCH (3cee0c Update protobuf version to 3.10.1)
 
 if __name__ != '__main__':
   try:

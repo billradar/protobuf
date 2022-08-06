@@ -10,11 +10,21 @@
   <email>protobuf-opensource@google.com</email>
   <active>yes</active>
  </lead>
+<<<<<<< HEAD   (64930e Merge "Add handcrafted libprotobuf-python BUILD.bazel file" )
  <date>2019-08-02</date>
  <time>15:59:08</time>
+=======
+ <date>2019-10-22</date>
+ <time>11:51:45</time>
+>>>>>>> BRANCH (3cee0c Update protobuf version to 3.10.1)
  <version>
+<<<<<<< HEAD   (64930e Merge "Add handcrafted libprotobuf-python BUILD.bazel file" )
   <release>3.9.1</release>
   <api>3.9.1</api>
+=======
+  <release>3.10.1</release>
+  <api>3.10.1</api>
+>>>>>>> BRANCH (3cee0c Update protobuf version to 3.10.1)
  </version>
  <stability>
   <release>stable</release>
@@ -389,5 +399,64 @@ G  A release.
    <license uri="https://opensource.org/licenses/BSD-3-Clause">3-Clause BSD License</license>
    <notes>GA release.</notes>
   </release>
+<<<<<<< HEAD   (64930e Merge "Add handcrafted libprotobuf-python BUILD.bazel file" )
+=======
+  <release>
+   <version>
+    <release>3.10.0RC1</release>
+    <api>3.10.0</api>
+   </version>
+   <stability>
+    <release>beta</release>
+    <api>beta</api>
+   </stability>
+   <date>2019-09-04</date>
+   <time>13:24:25</time>
+   <license uri="https://opensource.org/licenses/BSD-3-Clause">3-Clause BSD License</license>
+   <notes>GA release.</notes>
+  </release>
+  <release>
+   <version>
+    <release>3.10.0RC1</release>
+    <api>3.10.0</api>
+   </version>
+   <stability>
+    <release>beta</release>
+    <api>beta</api>
+   </stability>
+   <date>2019-09-05</date>
+   <time>10:12:46</time>
+   <license uri="https://opensource.org/licenses/BSD-3-Clause">3-Clause BSD License</license>
+   <notes>GA release.</notes>
+  </release>
+  <release>
+   <version>
+    <release>3.10.0</release>
+    <api>3.10.0</api>
+   </version>
+   <stability>
+    <release>stable</release>
+    <api>stable</api>
+   </stability>
+   <date>2019-09-12</date>
+   <time>13:48:02</time>
+   <license uri="https://opensource.org/licenses/BSD-3-Clause">3-Clause BSD License</license>
+   <notes>GA release.</notes>
+  </release>
+  <release>
+   <version>
+    <release>3.10.1</release>
+    <api>3.10.1</api>
+   </version>
+   <stability>
+    <release>stable</release>
+    <api>stable</api>
+   </stability>
+   <date>2019-10-22</date>
+   <time>11:51:45</time>
+   <license uri="https://opensource.org/licenses/BSD-3-Clause">3-Clause BSD License</license>
+   <notes>GA release.</notes>
+  </release>
+>>>>>>> BRANCH (3cee0c Update protobuf version to 3.10.1)
  </changelog>
 </package>

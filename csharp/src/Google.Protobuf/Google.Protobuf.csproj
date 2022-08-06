@@ -4,7 +4,11 @@
     <Description>C# runtime library for Protocol Buffers - Google's data interchange format.</Description>
     <Copyright>Copyright 2015, Google Inc.</Copyright>
     <AssemblyTitle>Google Protocol Buffers</AssemblyTitle>
+<<<<<<< HEAD   (64930e Merge "Add handcrafted libprotobuf-python BUILD.bazel file" )
     <VersionPrefix>3.9.1</VersionPrefix>
+=======
+    <VersionPrefix>3.10.1</VersionPrefix>
+>>>>>>> BRANCH (3cee0c Update protobuf version to 3.10.1)
     <LangVersion>6</LangVersion>
     <Authors>Google Inc.</Authors>
     <TargetFrameworks>netstandard1.0;netstandard2.0;net45</TargetFrameworks>
