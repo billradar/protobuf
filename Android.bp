@@ -126,10 +126,10 @@ cc_defaults {
         // This suffix for vendor and product must be updated
         // when a new version is imported.
         vendor: {
-            suffix: "-3.9.1",
+            suffix: "-3.10.1",
         },
         product: {
-            suffix: "-3.9.1",
+            suffix: "-3.10.1",
         },
     },
 }
