@@ -277,7 +277,7 @@ cc_library {
     },
     apex_available: [
         "//apex_available:platform",
-        "com.android.bluetooth",
+        "com.android.btservices",
         "com.android.appsearch",
         "com.android.virt",
     ],
@@ -502,7 +502,7 @@ java_library_static {
     apex_available: [
         "//apex_available:platform",
         // TODO(b/151068271) switch this to //apex_available:anyapex
-        "com.android.bluetooth",
+        "com.android.btservices",
     ],
 }
 
@@ -621,7 +621,7 @@ java_library_static {
         "//apex_available:platform",
         // TODO(b/151068271) switch below to //apex_available:anyapex
         "com.android.permission",
-        "com.android.bluetooth",
+        "com.android.btservices",
         "com.android.tethering",
         "com.android.wifi",
         "com.android.extservices",
