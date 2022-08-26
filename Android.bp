@@ -70,6 +70,10 @@ cc_defaults {
         "-Wno-sign-promo",
         "-Wno-unused-const-variable",
         "-Wno-error=user-defined-warnings",
+        // external/protobuf/src/google/protobuf/wire_format_lite.cc:100:9:
+        // warning: integer value -1 is outside the valid range of values [0, 7]
+        // for this enumeration type [-Wenum-constexpr-conversion]
+        "-Wno-error=enum-constexpr-conversion",
     ],
 
     target: {
