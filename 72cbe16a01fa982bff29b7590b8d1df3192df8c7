@@ -22,6 +22,30 @@
       },
       "revId": "72cbe16a01fa982bff29b7590b8d1df3192df8c7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59b4b158_b65f9b09",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2022-08-29T22:44:30Z",
+      "side": 1,
+      "message": "aosp-build-tools",
+      "parentUuid": "4b20b865_d1527766",
+      "range": {
+        "startLine": 11,
+        "startChar": 19,
+        "endLine": 11,
+        "endChar": 31
+      },
+      "revId": "72cbe16a01fa982bff29b7590b8d1df3192df8c7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
