@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f83e0e5a_f0efc382",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2022-08-30T02:15:29Z",
+      "side": 1,
+      "message": "Forrest build passes:\nhttps://android-build.googleplex.com/builds/branch-dashboard/aosp-build-tools?build_id\u003dP39889993",
+      "revId": "7ae2e0457afba9492f6e2c1488a83bca5dff012e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
