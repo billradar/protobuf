@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1dbb1b49_2e413d23",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1535516
+      },
+      "writtenOn": "2022-08-31T22:26:26Z",
+      "side": 1,
+      "message": "Sorry, I sent this out too soon. This will fail presubmit until aosp/2202661 is submitted",
+      "revId": "0c8b2447a77cc5aacd49a503af95173a1bc5816f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
