@@ -51,6 +51,24 @@
       "parentUuid": "4b1e5e23_1f099359",
       "revId": "11ab68f4b925dbd3a5703b7a6139acf805f37f2a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "68ffe6fd_bbb3c09a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2022-08-31T22:03:02Z",
+      "side": 1,
+      "message": "FWIW, danalbert also found this internal piper CL, http://cl/451177197, that removes an instance of ATOMIC_VAR_INIT for C++20 compatibility.",
+      "parentUuid": "99d2f9c5_e2e6bffd",
+      "revId": "11ab68f4b925dbd3a5703b7a6139acf805f37f2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
