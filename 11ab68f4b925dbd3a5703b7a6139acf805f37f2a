@@ -33,6 +33,24 @@
       "message": "This is code imported from upstream. Is this change a nice-to-have cleanup, or is it (or will it) be blocking something?",
       "revId": "11ab68f4b925dbd3a5703b7a6139acf805f37f2a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "99d2f9c5_e2e6bffd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-08-31T18:17:53Z",
+      "side": 1,
+      "message": "This code was removed upstream in https://android.googlesource.com/platform/external/protobuf/+/a00125024e9231d76746bd394fef8876f5cc15e2%5E1..a00125024e9231d76746bd394fef8876f5cc15e2/",
+      "parentUuid": "4b1e5e23_1f099359",
+      "revId": "11ab68f4b925dbd3a5703b7a6139acf805f37f2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
