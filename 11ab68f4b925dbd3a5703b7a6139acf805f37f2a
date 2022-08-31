@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5c3be7e_bce76b32",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2022-08-31T06:30:05Z",
+      "side": 1,
+      "message": "There are more uses of ATOMIC_VAR_INIT in external/protobuf itself (from auto-generated files that are checked in), but they don\u0027t cause build failures -- maybe because C++20 isn\u0027t the default yet, or maybe because the deprecation warnings aren\u0027t errors.\n",
+      "revId": "11ab68f4b925dbd3a5703b7a6139acf805f37f2a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
