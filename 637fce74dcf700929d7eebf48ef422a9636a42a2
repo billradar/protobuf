@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0cf8b402_0dec9be9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2022-09-01T20:46:18Z",
+      "side": 1,
+      "message": "Forrest build on tradefed branch passes now:\nhttps://android-build.googleplex.com/builds/branch-dashboard/tradefed?build_id\u003dP40071849",
+      "revId": "637fce74dcf700929d7eebf48ef422a9636a42a2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
