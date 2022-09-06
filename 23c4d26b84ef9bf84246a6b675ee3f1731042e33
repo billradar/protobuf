@@ -16,6 +16,24 @@
       "message": "Hey Joe, can you help merging this CL ?",
       "revId": "23c4d26b84ef9bf84246a6b675ee3f1731042e33",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "934d1e3d_aff5a657",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1951966
+      },
+      "writtenOn": "2022-09-06T19:23:38Z",
+      "side": 1,
+      "message": "Hi Joe, could you also please help reviewing other 3 CLs in the same submitted bundle?",
+      "parentUuid": "03944d83_4b48ab23",
+      "revId": "23c4d26b84ef9bf84246a6b675ee3f1731042e33",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
