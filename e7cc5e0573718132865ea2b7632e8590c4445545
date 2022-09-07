@@ -16,6 +16,24 @@
       "message": "Will wait on aosp/2194343 to be merged before rebasing this CL and solve all merge conflict",
       "revId": "e7cc5e0573718132865ea2b7632e8590c4445545",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b4cfad02_a8623578",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1881060
+      },
+      "writtenOn": "2022-09-07T00:07:40Z",
+      "side": 1,
+      "message": "Above Cl is merged.\nThis CL is now ready for review",
+      "parentUuid": "c57afb4d_3b8400ec",
+      "revId": "e7cc5e0573718132865ea2b7632e8590c4445545",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
