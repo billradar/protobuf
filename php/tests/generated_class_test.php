@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (e49b1e Merge "Remove package rule, it is now supplied by the conver)
 <?php
 
 require_once('generated/NoNamespaceEnum.php');
@@ -1507,3 +1508,5 @@ class GeneratedClassTest extends TestBase
         $m->setOptionalString($values[0]);
     }
 }
+=======
+>>>>>>> BRANCH (24487d Updating version.json and repo version numbers to: 21.6)
