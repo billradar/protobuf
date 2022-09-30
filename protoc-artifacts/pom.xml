@@ -8,7 +8,11 @@
   </parent>
   <groupId>com.google.protobuf</groupId>
   <artifactId>protoc</artifactId>
+<<<<<<< HEAD   (3323f5 Merge "Use std::string in javanano and javamicro plugins.")
   <version>3.9.1</version>
+=======
+  <version>3.21.6</version>
+>>>>>>> BRANCH (24487d Updating version.json and repo version numbers to: 21.6)
   <packaging>pom</packaging>
   <name>Protobuf Compiler</name>
   <description>
@@ -19,7 +23,7 @@
   <url>https://developers.google.com/protocol-buffers/</url>
   <licenses>
     <license>
-      <name>3-Clause BSD License</name>
+      <name>BSD-3-Clause</name>
       <url>https://opensource.org/licenses/BSD-3-Clause</url>
       <distribution>repo</distribution>
     </license>
@@ -71,8 +75,8 @@
                   <type>exe</type>
                 </artifact>
                 <artifact>
-                  <file>${basedir}/target/osx/x86_32/protoc.exe</file>
-                  <classifier>osx-x86_32</classifier>
+                  <file>${basedir}/target/osx/aarch_64/protoc.exe</file>
+                  <classifier>osx-aarch_64</classifier>
                   <type>exe</type>
                 </artifact>
                 <artifact>
@@ -83,6 +87,11 @@
                 <artifact>
                   <file>${basedir}/target/linux/ppcle_64/protoc.exe</file>
                   <classifier>linux-ppcle_64</classifier>
+                  <type>exe</type>
+	  	</artifact>
+                <artifact>
+                  <file>${basedir}/target/linux/s390_64/protoc.exe</file>
+                  <classifier>linux-s390_64</classifier>
                   <type>exe</type>
                 </artifact>
               </artifacts>
