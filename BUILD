@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (e49b1e Merge "Remove package rule, it is now supplied by the conver)
 # Bazel (https://bazel.build/) BUILD file for Protobuf.
 
 load("@rules_cc//cc:defs.bzl", "cc_binary", "cc_library", "cc_test", "objc_library")
@@ -1206,3 +1207,5 @@ cc_binary(
     ],
     visibility = ["//visibility:public"],
 )
+=======
+>>>>>>> BRANCH (24487d Updating version.json and repo version numbers to: 21.6)

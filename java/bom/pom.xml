@@ -4,7 +4,11 @@
 
   <groupId>com.google.protobuf</groupId>
   <artifactId>protobuf-bom</artifactId>
+<<<<<<< HEAD   (e49b1e Merge "Remove package rule, it is now supplied by the conver)
   <version>3.9.1</version>
+=======
+  <version>3.21.6</version>
+>>>>>>> BRANCH (24487d Updating version.json and repo version numbers to: 21.6)
   <packaging>pom</packaging>
 
   <name>Protocol Buffers [BOM]</name>
@@ -29,8 +33,8 @@
 
   <licenses>
     <license>
-      <name>The Apache License, Version 2.0</name>
-      <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
+      <name>BSD-3-Clause</name>
+      <url>https://opensource.org/licenses/BSD-3-Clause</url>
     </license>
   </licenses>
 
