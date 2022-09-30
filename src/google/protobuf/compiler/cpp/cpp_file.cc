@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (81c66b Merge "Fix license: Unsafe.java has classpath exception")
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 // https://developers.google.com/protocol-buffers/
@@ -1483,3 +1484,5 @@ void FileGenerator::GenerateProto2NamespaceEnumSpecializations(
 }  // namespace compiler
 }  // namespace protobuf
 }  // namespace google
+=======
+>>>>>>> BRANCH (24487d Updating version.json and repo version numbers to: 21.6)

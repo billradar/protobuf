@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (81c66b Merge "Fix license: Unsafe.java has classpath exception")
 {
   "name": "google-protobuf",
   "version": "3.9.1",
@@ -24,3 +25,5 @@
   "author": "Google Protocol Buffers Team",
   "license": "BSD-3-Clause"
 }
+=======
+>>>>>>> BRANCH (24487d Updating version.json and repo version numbers to: 21.6)

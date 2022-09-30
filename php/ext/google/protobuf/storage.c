@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (81c66b Merge "Fix license: Unsafe.java has classpath exception")
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 // https://developers.google.com/protocol-buffers/
@@ -1152,3 +1153,5 @@ const char* layout_get_oneof_case(MessageLayout* layout, const void* storage,
   const upb_fielddef* field = upb_oneofdef_itof(oneof, *oneof_case);
   return upb_fielddef_name(field);
 }
+=======
+>>>>>>> BRANCH (24487d Updating version.json and repo version numbers to: 21.6)

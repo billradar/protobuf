@@ -30,6 +30,7 @@
 
 # Copyright 2007 Google Inc. All Rights Reserved.
 
+<<<<<<< HEAD   (81c66b Merge "Fix license: Unsafe.java has classpath exception")
 __version__ = '3.9.1'
 
 if __name__ != '__main__':
@@ -37,3 +38,6 @@ if __name__ != '__main__':
     __import__('pkg_resources').declare_namespace(__name__)
   except ImportError:
     __path__ = __import__('pkgutil').extend_path(__path__, __name__)
+=======
+__version__ = '4.21.6'
+>>>>>>> BRANCH (24487d Updating version.json and repo version numbers to: 21.6)
