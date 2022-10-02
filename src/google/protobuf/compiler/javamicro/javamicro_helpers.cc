@@ -55,7 +55,7 @@ namespace {
 
 const char* kDefaultPackage = "";
 
-const std::string& FieldName(const FieldDescriptor* field) {
+const string& FieldName(const FieldDescriptor* field) {
   // Groups are hacky:  The name of the field is just the lower-cased name
   // of the group type.  In Java, though, we would like to retain the original
   // capitalization of the type name.
@@ -66,8 +66,8 @@ const std::string& FieldName(const FieldDescriptor* field) {
   }
 }
 
-std::string UnderscoresToCamelCaseImpl(const std::string& input, bool cap_next_letter) {
-  std::string result;
+string UnderscoresToCamelCaseImpl(const string& input, bool cap_next_letter) {
+  string result;
   // Note:  I distrust ctype.h due to locales.
   for (int i = 0; i < input.size(); i++) {
     if ('a' <= input[i] && input[i] <= 'z') {
@@ -99,19 +99,19 @@ std::string UnderscoresToCamelCaseImpl(const std::string& input, bool cap_next_l
 
 }  // namespace
 
-std::string UnderscoresToCamelCase(const FieldDescriptor* field) {
+string UnderscoresToCamelCase(const FieldDescriptor* field) {
   return UnderscoresToCamelCaseImpl(FieldName(field), false);
 }
 
-std::string UnderscoresToCapitalizedCamelCase(const FieldDescriptor* field) {
+string UnderscoresToCapitalizedCamelCase(const FieldDescriptor* field) {
   return UnderscoresToCamelCaseImpl(FieldName(field), true);
 }
 
-std::string UnderscoresToCamelCase(const MethodDescriptor* method) {
+string UnderscoresToCamelCase(const MethodDescriptor* method) {
   return UnderscoresToCamelCaseImpl(method->name(), false);
 }
 
-std::string StripProto(const std::string& filename) {
+string StripProto(const string& filename) {
   if (HasSuffixString(filename, ".protodevel")) {
     return StripSuffixString(filename, ".protodevel");
   } else {
@@ -119,15 +119,15 @@ std::string StripProto(const std::string& filename) {
   }
 }
 
-std::string FileClassName(const Params& params, const FileDescriptor* file) {
+string FileClassName(const Params& params, const FileDescriptor* file) {
   if (params.has_java_outer_classname(file->name())) {
     return params.java_outer_classname(file->name());
   } else {
     // Use the filename itself with underscores removed
     // and a CamelCase style name.
-    std::string basename;
-    std::string::size_type last_slash = file->name().find_last_of('/');
-    if (last_slash == std::string::npos) {
+    string basename;
+    string::size_type last_slash = file->name().find_last_of('/');
+    if (last_slash == string::npos) {
       basename = file->name();
     } else {
       basename = file->name().substr(last_slash + 1);
@@ -136,11 +136,11 @@ std::string FileClassName(const Params& params, const FileDescriptor* file) {
   }
 }
 
-std::string FileJavaPackage(const Params& params, const FileDescriptor* file) {
+string FileJavaPackage(const Params& params, const FileDescriptor* file) {
   if (params.has_java_package(file->name())) {
     return params.java_package(file->name());
   } else {
-    std::string result = kDefaultPackage;
+    string result = kDefaultPackage;
     if (!file->package().empty()) {
       if (!result.empty()) result += '.';
       result += file->package();
@@ -158,9 +158,9 @@ bool IsOuterClassNeeded(const Params& params, const FileDescriptor* file) {
   return !params.java_multiple_files(file->name());
 }
 
-std::string ToJavaName(const Params& params, const std::string& name, bool is_class,
+string ToJavaName(const Params& params, const string& name, bool is_class,
     const Descriptor* parent, const FileDescriptor* file) {
-  std::string result;
+  string result;
   if (parent != NULL) {
     result.append(ClassName(params, parent));
   } else if (is_class && params.java_multiple_files(file->name())) {
@@ -173,14 +173,14 @@ std::string ToJavaName(const Params& params, const std::string& name, bool is_cl
   return result;
 }
 
-std::string ClassName(const Params& params, const FileDescriptor* descriptor) {
-  std::string result = FileJavaPackage(params, descriptor);
+string ClassName(const Params& params, const FileDescriptor* descriptor) {
+  string result = FileJavaPackage(params, descriptor);
   if (!result.empty()) result += '.';
   result += FileClassName(params, descriptor);
   return result;
 }
 
-std::string ClassName(const Params& params, const EnumDescriptor* descriptor) {
+string ClassName(const Params& params, const EnumDescriptor* descriptor) {
   // An enum's class name is the enclosing message's class name or the outer
   // class name.
   const Descriptor* parent = descriptor->containing_type();
@@ -191,8 +191,8 @@ std::string ClassName(const Params& params, const EnumDescriptor* descriptor) {
   }
 }
 
-std::string FieldConstantName(const FieldDescriptor *field) {
-  std::string name = field->name() + "_FIELD_NUMBER";
+string FieldConstantName(const FieldDescriptor *field) {
+  string name = field->name() + "_FIELD_NUMBER";
   UpperString(&name);
   return name;
 }
@@ -263,7 +263,7 @@ const char* BoxedPrimitiveTypeName(JavaType type) {
   return NULL;
 }
 
-bool AllAscii(const std::string& text) {
+bool AllAscii(const string& text) {
   for (int i = 0; i < text.size(); i++) {
     if ((text[i] & 0x80) != 0) {
       return false;
@@ -272,7 +272,7 @@ bool AllAscii(const std::string& text) {
   return true;
 }
 
-std::string DefaultValue(const Params& params, const FieldDescriptor* field) {
+string DefaultValue(const Params& params, const FieldDescriptor* field) {
   // Switch on cpp_type since we need to know which default_value_* method
   // of FieldDescriptor to call.
   switch (field->cpp_type()) {

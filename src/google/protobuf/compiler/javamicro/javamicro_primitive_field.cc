@@ -182,7 +182,7 @@ bool IsFastStringHandling(const FieldDescriptor* descriptor,
 }
 
 void SetPrimitiveVariables(const FieldDescriptor* descriptor, const Params params,
-                           std::map<std::string, std::string>* variables) {
+                           std::map<string, string>* variables) {
   (*variables)["name"] =
     UnderscoresToCamelCase(descriptor);
   (*variables)["capitalized_name"] =
@@ -323,7 +323,7 @@ GenerateSerializedSizeCode(io::Printer* printer) const {
   }
 }
 
-std::string PrimitiveFieldGenerator::GetBoxedType() const {
+string PrimitiveFieldGenerator::GetBoxedType() const {
   return BoxedPrimitiveTypeName(GetJavaType(descriptor_));
 }
 
@@ -666,7 +666,7 @@ GenerateSerializedSizeCode(io::Printer* printer) const {
   printer->Print("}\n");
 }
 
-std::string RepeatedPrimitiveFieldGenerator::GetBoxedType() const {
+string RepeatedPrimitiveFieldGenerator::GetBoxedType() const {
   return BoxedPrimitiveTypeName(GetJavaType(descriptor_));
 }
 
