@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (3323f5 Merge "Use std::string in javanano and javamicro plugins.")
 <?php
 
 require_once('generated/NoNamespaceEnum.php');
@@ -1507,3 +1508,5 @@ class GeneratedClassTest extends TestBase
         $m->setOptionalString($values[0]);
     }
 }
+=======
+>>>>>>> BRANCH (1dc63e Update versions and upb commit (#10676))

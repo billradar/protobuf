@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (3323f5 Merge "Use std::string in javanano and javamicro plugins.")
 {
   "name": "google-protobuf",
   "version": "3.9.1",
@@ -24,3 +25,5 @@
   "author": "Google Protocol Buffers Team",
   "license": "BSD-3-Clause"
 }
+=======
+>>>>>>> BRANCH (1dc63e Update versions and upb commit (#10676))
