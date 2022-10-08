@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (3323f5 Merge "Use std::string in javanano and javamicro plugins.")
 # Bazel (https://bazel.build/) BUILD file for Protobuf.
 
 load("@rules_cc//cc:defs.bzl", "cc_binary", "cc_library", "cc_test", "objc_library")
@@ -1206,3 +1207,5 @@ cc_binary(
     ],
     visibility = ["//visibility:public"],
 )
+=======
+>>>>>>> BRANCH (1dc63e Update versions and upb commit (#10676))
