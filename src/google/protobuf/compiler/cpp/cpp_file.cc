@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (16d2d0 Merge "Fix errorprone warnings that should be errors")
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 // https://developers.google.com/protocol-buffers/
@@ -1483,3 +1484,5 @@ void FileGenerator::GenerateProto2NamespaceEnumSpecializations(
 }  // namespace compiler
 }  // namespace protobuf
 }  // namespace google
+=======
+>>>>>>> BRANCH (1dc63e Update versions and upb commit (#10676))
