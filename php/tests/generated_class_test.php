@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (16d2d0 Merge "Fix errorprone warnings that should be errors")
 <?php
 
 require_once('generated/NoNamespaceEnum.php');
@@ -1507,3 +1508,5 @@ class GeneratedClassTest extends TestBase
         $m->setOptionalString($values[0]);
     }
 }
+=======
+>>>>>>> BRANCH (1dc63e Update versions and upb commit (#10676))
