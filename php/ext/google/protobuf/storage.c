@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (16d2d0 Merge "Fix errorprone warnings that should be errors")
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 // https://developers.google.com/protocol-buffers/
@@ -1152,3 +1153,5 @@ const char* layout_get_oneof_case(MessageLayout* layout, const void* storage,
   const upb_fielddef* field = upb_oneofdef_itof(oneof, *oneof_case);
   return upb_fielddef_name(field);
 }
+=======
+>>>>>>> BRANCH (1dc63e Update versions and upb commit (#10676))
