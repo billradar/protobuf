@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "673d08a6_8e8d496d",
+        "filename": "METADATA",
+        "patchSetId": 16
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-10-31T21:14:54Z",
+      "side": 1,
+      "message": "Is the `3.` intentional here?",
+      "range": {
+        "startLine": 19,
+        "startChar": 44,
+        "endLine": 19,
+        "endChar": 46
+      },
+      "revId": "a4d38792ca9cfbd348bf27050f633a6dfc068c77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
