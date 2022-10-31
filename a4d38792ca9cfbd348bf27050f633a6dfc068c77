@@ -22,6 +22,30 @@
       },
       "revId": "a4d38792ca9cfbd348bf27050f633a6dfc068c77",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e0d6572_157b26e9",
+        "filename": "METADATA",
+        "patchSetId": 16
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2022-10-31T21:20:05Z",
+      "side": 1,
+      "message": "Yes. Upstream dropped the leading \"3\" from the version number, but it still includes it for Java and for vulnerability reporting purposes. See for example https://nvd.nist.gov/vuln/detail/CVE-2022-3171\n\nAs far as I can tell, we should keep the \"3\" in the CPE tag.",
+      "parentUuid": "673d08a6_8e8d496d",
+      "range": {
+        "startLine": 19,
+        "startChar": 44,
+        "endLine": 19,
+        "endChar": 46
+      },
+      "revId": "a4d38792ca9cfbd348bf27050f633a6dfc068c77",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
