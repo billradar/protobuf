@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1811bca1_54ef5aeb",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-11-10T21:43:14Z",
+      "side": 1,
+      "message": "This does exist upstream in the version we are using, but were removed in https://github.com/protocolbuffers/protobuf/commit/ed5c57a574aa24bc49432baced51aa6d01fbf38a, which is not in a release yet.",
+      "range": {
+        "startLine": 10,
+        "startChar": 52,
+        "endLine": 11,
+        "endChar": 12
+      },
+      "revId": "3b3d2dcf4c0a58bb8e0a4070743afa9c0ec08a72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}

@@ -16,6 +16,24 @@
       "message": "Cannot just remove this: java/core/src/stubs/sun/misc/Unsafe.java is GPL with classpath exception.",
       "revId": "3b832650f235fcd2d4cb448f1799dfb0bfaf0f42",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24debb47_01858eaa",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-11-10T21:43:14Z",
+      "side": 0,
+      "message": "This file is not from upstream, it\u0027s a local addition that we only use in `libs` to work around a compilation issue.  We should apply `SPDX-license-identifier-GPL-2.0-with-classpath-exception` specifically to the `libcore_private.stubs` module.",
+      "parentUuid": "f1a17f6b_2c02d243",
+      "revId": "3b832650f235fcd2d4cb448f1799dfb0bfaf0f42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
