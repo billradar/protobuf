@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f49cade_7e147205",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2022-11-10T00:00:09Z",
+      "side": 1,
+      "message": "The test failure is spurious, but it looks like aosp/2295582 will fix barbet. Temporary -2 until presubmit over there finishes, so that we can avoid unnecessary churn.",
+      "revId": "72e4ce8928010c6a36e3928415a4dabfbb80f8a9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
