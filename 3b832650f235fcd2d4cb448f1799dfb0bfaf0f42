@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1a17f6b_2c02d243",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 1359095
+      },
+      "writtenOn": "2022-11-10T20:44:39Z",
+      "side": 0,
+      "message": "Cannot just remove this: java/core/src/stubs/sun/misc/Unsafe.java is GPL with classpath exception.",
+      "revId": "3b832650f235fcd2d4cb448f1799dfb0bfaf0f42",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
