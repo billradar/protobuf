@@ -22,6 +22,30 @@
       },
       "revId": "3b3d2dcf4c0a58bb8e0a4070743afa9c0ec08a72",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15e002cd_df39053f",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2022-11-22T19:50:16Z",
+      "side": 1,
+      "message": "The directory has a mix of licenses and the deletion should merge cleanly on the next upgrade, so I think it will be less effort to just remove this.",
+      "parentUuid": "1811bca1_54ef5aeb",
+      "range": {
+        "startLine": 10,
+        "startChar": 52,
+        "endLine": 11,
+        "endChar": 12
+      },
+      "revId": "3b3d2dcf4c0a58bb8e0a4070743afa9c0ec08a72",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
