@@ -16,6 +16,24 @@
       "message": "It\u0027s generally best practice to leave this as the year of creation.",
       "revId": "787b3c84301909ce249cdd6a460abc6c1f78b214",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "88bf42fc_4d305e39",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1307979
+      },
+      "writtenOn": "2022-11-25T19:44:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "627b6ccf_15487624",
+      "revId": "787b3c84301909ce249cdd6a460abc6c1f78b214",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
