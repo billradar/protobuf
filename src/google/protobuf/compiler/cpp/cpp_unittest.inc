@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (10cd4c Merge "Exclude javascript generator" into emu-master-dev)
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 // https://developers.google.com/protocol-buffers/
@@ -2232,3 +2233,5 @@ TEST(DESCRIPTOR_INIT_TEST_NAME, Initialized) {
 }  // namespace google
 
 #include <google/protobuf/port_undef.inc>
+=======
+>>>>>>> BRANCH (cd7f3b Adding targets for bootstrap proto srcs (#11657))
