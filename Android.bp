@@ -118,6 +118,10 @@ cc_defaults {
             suffix: "-21.7",
         },
     },
+
+    // Turn off coverage as a workaround for coverage boot failure.
+    // http://b/269981180
+    native_coverage: false,
 }
 
 // C++ lite library for the NDK.
