@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d567ee7d_516e659c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000701
+      },
+      "writtenOn": "2023-04-14T16:43:36Z",
+      "side": 1,
+      "message": "I read the comment thread there. It makes sense. Thanks for the context.",
+      "revId": "f08d3ec27ef8ba40ca58214a3ab205deb85cf1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7588f59d_cce2ae79",
