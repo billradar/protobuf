@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7588f59d_cce2ae79",
+        "filename": "src/google/protobuf/map.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 1114,
+      "author": {
+        "id": 1565997
+      },
+      "writtenOn": "2023-04-14T16:20:00Z",
+      "side": 1,
+      "message": "In https://github.com/protocolbuffers/protobuf/blob/main/src/google/protobuf/map.h#L696\n\n`KeyMapBase` is inside the `internal` namespace, but the `Map` class in our version isn\u0027t. There\u0027s more context on making the `MultiplyWithOverflow` function a free function inside of the `internal` namespace on Piper.",
+      "range": {
+        "startLine": 1114,
+        "startChar": 14,
+        "endLine": 1114,
+        "endChar": 22
+      },
+      "revId": "f08d3ec27ef8ba40ca58214a3ab205deb85cf1c9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
