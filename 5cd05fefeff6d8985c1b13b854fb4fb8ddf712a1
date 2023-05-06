@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "589a8ccd_004481aa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000701
+      },
+      "writtenOn": "2023-05-06T03:11:04Z",
+      "side": 1,
+      "message": "Colin, does this flag propagate correctly?",
+      "revId": "5cd05fefeff6d8985c1b13b854fb4fb8ddf712a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
