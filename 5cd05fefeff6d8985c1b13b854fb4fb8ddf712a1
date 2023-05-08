@@ -16,6 +16,24 @@
       "message": "Colin, does this flag propagate correctly?",
       "revId": "5cd05fefeff6d8985c1b13b854fb4fb8ddf712a1",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a10ec6bf_611f69be",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1064003
+      },
+      "writtenOn": "2023-05-08T15:57:06Z",
+      "side": 1,
+      "message": "It should after aosp/2363992, and I confirmed in the generated proguard_configuration that it\u0027s getting inherited.",
+      "parentUuid": "589a8ccd_004481aa",
+      "revId": "5cd05fefeff6d8985c1b13b854fb4fb8ddf712a1",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
