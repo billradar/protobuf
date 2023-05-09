@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bbed6693_04cd6d16",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1242539
+      },
+      "writtenOn": "2023-05-09T17:12:09Z",
+      "side": 1,
+      "message": "Statsd as a mainline module will run mts on older platforms, which will encounter protobuf linking issues due to protobuf being backwards incompatible at runtime.",
+      "revId": "500addd9b24819350fb3c104a05d3d241b6981fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
