@@ -16,6 +16,29 @@
       "message": "Statsd as a mainline module will run mts on older platforms, which will encounter protobuf linking issues due to protobuf being backwards incompatible at runtime.",
       "revId": "500addd9b24819350fb3c104a05d3d241b6981fc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3ac7bd75_964d31cb",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1000701
+      },
+      "writtenOn": "2023-05-09T17:52:18Z",
+      "side": 1,
+      "message": "Are these two necessary. I don\u0027t want this to end up being used by non-tests. Or does cc_test_library already prohibit that?",
+      "range": {
+        "startLine": 282,
+        "startChar": 8,
+        "endLine": 283,
+        "endChar": 32
+      },
+      "revId": "500addd9b24819350fb3c104a05d3d241b6981fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
