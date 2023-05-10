@@ -39,6 +39,30 @@
       },
       "revId": "500addd9b24819350fb3c104a05d3d241b6981fc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df882ebf_a7150ec7",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 1242539
+      },
+      "writtenOn": "2023-05-10T20:29:55Z",
+      "side": 1,
+      "message": "cc_test_library should prevent targets outside of cc_test or similar from linking the library. The apex_available is another check. I figured the platform may have a use-case in the future to link it statically for tests as well.",
+      "parentUuid": "3ac7bd75_964d31cb",
+      "range": {
+        "startLine": 282,
+        "startChar": 8,
+        "endLine": 283,
+        "endChar": 32
+      },
+      "revId": "500addd9b24819350fb3c104a05d3d241b6981fc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
