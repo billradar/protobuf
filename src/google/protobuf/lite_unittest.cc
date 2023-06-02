@@ -145,6 +145,20 @@ TEST(ParseVarintTest, Varint64) {
   test_value(std::numeric_limits<uint64_t>::max(), 10);
 }
 
+TEST(Lite, AllLiteZeroPadded) {
+  std::string data;
+
+  {
+    protobuf_unittest::ForeignMessageLite message, message2;
+    message.set_c(123);
+    data = message.SerializeAsString();
+    data += std::string(16, '\0');
+    message2.ParseFromArray(data.data(), data.size());
+    EXPECT_TRUE(message2.has_c());
+    EXPECT_EQ(message2.c(), 123);
+  }
+}
+
 TEST(Lite, AllLite1) {
   std::string data;
 

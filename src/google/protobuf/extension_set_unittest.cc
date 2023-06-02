@@ -853,7 +853,7 @@ TEST(ExtensionSetTest, SpaceUsedExcludingSelf) {
         message->GetRepeatedExtension(unittest::repeated_##type##_extension)   \
             .Capacity();                                                       \
     EXPECT_GE(old_capacity,                                                    \
-              (RepeatedFieldLowerClampLimit<cpptype, sizeof(void*)>()));       \
+              (RepeatedFieldLowerClampLimit<cpptype, sizeof(int64_t)>()));     \
     for (int i = 0; i < 16; ++i) {                                             \
       message->AddExtension(unittest::repeated_##type##_extension, value);     \
     }                                                                          \
