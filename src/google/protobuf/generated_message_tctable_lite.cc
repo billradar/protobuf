@@ -144,6 +144,7 @@ static uint32_t FastDecodeTag(uint8_t coded_tag) {
 }
 
 // On the fast path, a (matching) 2-byte tag always needs to be decoded.
+PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW
 static uint32_t FastDecodeTag(uint16_t coded_tag) {
   uint32_t result = coded_tag;
   result += static_cast<int8_t>(coded_tag);

@@ -744,6 +744,10 @@ cc_defaults {
         canonical_path_from_root: false,
     },
     shared_libs: ["liblog"],
+    sanitize: {
+        all_undefined: true,
+        integer_overflow: true,
+    },
 }
 
 filegroup {

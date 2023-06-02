@@ -737,6 +737,16 @@
 #define PROTOBUF_HAVE_ATTRIBUTE_WEAK 0
 #endif
 
+#ifdef PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW
+#error PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW was previously defined
+#endif
+#if __has_attribute(no_sanitize)
+#  define PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW \
+         __attribute__((no_sanitize("unsigned-integer-overflow")))
+#else
+#  define PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW
+#endif
+
 // Macros to detect sanitizers.
 #ifdef PROTOBUF_ASAN
 #error PROTOBUF_ASAN was previously defined
