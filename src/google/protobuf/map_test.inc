@@ -472,7 +472,9 @@ TEST_F(MapImplTest, CopyIteratorStressTest) {
   std::vector<Map<int32_t, int32_t>::iterator> v;
   const int kIters = 1e5;
   for (uint32_t i = 0; i < kIters; i++) {
-    int32_t key = (3 + i * (5 + i * (-8 + i * (62 + i)))) & 0x77777777;
+    int32_t key = [=]() PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW {
+      return (3 + i * (5 + i * (-8 + i * (62 + i)))) & 0x77777777;
+    }();
     map_[key] = i;
     v.push_back(map_.find(key));
   }
@@ -549,6 +551,7 @@ static void TestOldVersusNewIterator(int skip, Map<int, int>* m) {
 }
 
 // Create and test an n-element Map, with emphasis on iterator correctness.
+PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW
 static void StressTestIterators(int n) {
   GOOGLE_LOG(INFO) << "StressTestIterators " << n;
   GOOGLE_CHECK_GT(n, 0);
@@ -624,7 +627,9 @@ TEST_F(MapImplTest, IteratorInvalidation) {
   while (n > 1 && s.size() < 25) {
     s.insert(n);
     n = static_cast<int>(n * 100 / (101.0 + (frog & 63)));
-    frog *= k2;
+    frog = [=]() PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW {
+      return frog * k2;
+    }();
     frog ^= frog >> 17;
   }
   // Ensure we test a few small sizes.
@@ -3707,29 +3712,30 @@ TEST(MapSerializationTest, Deterministic) {
       (*inner.mutable_m())[-200] = 0;
   uint64_t frog = 9;
   const uint64_t multiplier = 0xa29cd16f;
-  for (int i = 0; i < kIters; i++) {
-    const int32_t i32 = static_cast<int32_t>(frog & 0xffffffff);
-    const uint32_t u32 = static_cast<uint32_t>(i32) * 91919;
-    const int64_t i64 = static_cast<int64_t>(frog);
-    const uint64_t u64 = frog * static_cast<uint64_t>(187321);
-    const bool b = i32 > 0;
-    const std::string s = ConstructKey(frog);
-    (*inner.mutable_m())[i] = i32;
-    (*t.mutable_m_int32())[i32] = (*t.mutable_m_sint32())[i32] =
-        (*t.mutable_m_sfixed32())[i32] = inner;
-    (*t.mutable_m_uint32())[u32] = (*t.mutable_m_fixed32())[u32] = inner;
-    (*t.mutable_m_int64())[i64] = (*t.mutable_m_sint64())[i64] =
-        (*t.mutable_m_sfixed64())[i64] = inner;
-    (*t.mutable_m_uint64())[u64] = (*t.mutable_m_fixed64())[u64] = inner;
-    (*t.mutable_m_bool())[b] = inner;
-    (*t.mutable_m_string())[s] = inner;
-    (*t.mutable_m_string())[s + std::string(
-                                    1 << (u32 % static_cast<uint32_t>(9)), b)] =
-        inner;
-    inner.mutable_m()->erase(i);
-    frog = frog * multiplier + i;
-    frog ^= (frog >> 41);
-  }
+  [&]() PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW {
+    for (int i = 0; i < kIters; i++) {
+      const int32_t i32 = static_cast<int32_t>(frog & 0xffffffff);
+      const uint32_t u32 = static_cast<uint32_t>(i32) * 91919;
+      const int64_t i64 = static_cast<int64_t>(frog);
+      const uint64_t u64 = frog * static_cast<uint64_t>(187321);
+      const bool b = i32 > 0;
+      const std::string s = ConstructKey(frog);
+      (*inner.mutable_m())[i] = i32;
+      (*t.mutable_m_int32())[i32] = (*t.mutable_m_sint32())[i32] =
+          (*t.mutable_m_sfixed32())[i32] = inner;
+      (*t.mutable_m_uint32())[u32] = (*t.mutable_m_fixed32())[u32] = inner;
+      (*t.mutable_m_int64())[i64] = (*t.mutable_m_sint64())[i64] =
+          (*t.mutable_m_sfixed64())[i64] = inner;
+      (*t.mutable_m_uint64())[u64] = (*t.mutable_m_fixed64())[u64] = inner;
+      (*t.mutable_m_bool())[b] = inner;
+      (*t.mutable_m_string())[s] = inner;
+      std::string suffix(1 << (u32 % static_cast<uint32_t>(9)), b);
+      (*t.mutable_m_string())[s + suffix] = inner;
+      inner.mutable_m()->erase(i);
+      frog = frog * multiplier + i;
+      frog ^= (frog >> 41);
+    }
+  }();
 
   // Verifies if two consecutive calls to deterministic serialization produce
   // the same bytes. Deterministic serialization means the same serialization

@@ -194,12 +194,9 @@ class PROTOBUF_EXPORT EpsCopyInputStream {
   }
   bool EndedAtLimit() const { return last_tag_minus_1_ == 0; }
   bool EndedAtEndOfStream() const { return last_tag_minus_1_ == 1; }
+  PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW
   void SetLastTag(uint32_t tag) {
-#if __has_builtin(__builtin_sub_overflow)
-    __builtin_sub_overflow(tag, 1, &last_tag_minus_1_);
-#else
     last_tag_minus_1_ = tag - 1;
-#endif
   }
   void SetEndOfStream() { last_tag_minus_1_ = 1; }
   bool IsExceedingLimit(const char* ptr) {
@@ -541,7 +538,8 @@ inline const char* VarintParseSlow(const char* p, uint32_t res, uint64_t* out) {
 }
 
 template <typename T>
-PROTOBUF_NODISCARD const char* VarintParse(const char* p, T* out) {
+PROTOBUF_NODISCARD PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW
+const char* VarintParse(const char* p, T* out) {
   auto ptr = reinterpret_cast<const uint8_t*>(p);
   uint32_t res = ptr[0];
   if (!(res & 0x80)) {
@@ -564,6 +562,7 @@ PROTOBUF_EXPORT
 std::pair<const char*, uint32_t> ReadTagFallback(const char* p, uint32_t res);
 
 // Same as ParseVarint but only accept 5 bytes at most.
+PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW
 inline const char* ReadTag(const char* p, uint32_t* out,
                            uint32_t /*max_tag*/ = 0) {
   uint32_t res = static_cast<uint8_t>(p[0]);
@@ -572,13 +571,7 @@ inline const char* ReadTag(const char* p, uint32_t* out,
     return p + 1;
   }
   uint32_t second = static_cast<uint8_t>(p[1]);
-#if __has_builtin(__builtin_add_overflow) && __has_builtin(__builtin_sub_overflow)
-  uint32_t second_minus_1;
-  __builtin_sub_overflow(second, 1, &second_minus_1);
-  __builtin_add_overflow(res, second_minus_1 << 7, &res);
-#else
   res += (second - 1) << 7;
-#endif
   if (second < 128) {
     *out = res;
     return p + 2;
