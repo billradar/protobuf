@@ -337,6 +337,7 @@ std::pair<const char*, uint64_t> VarintParseSlow64(const char* p,
   return {nullptr, 0};
 }
 
+PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW
 std::pair<const char*, uint32_t> ReadTagFallback(const char* p, uint32_t res) {
   for (std::uint32_t i = 2; i < 5; i++) {
     uint32_t byte = static_cast<uint8_t>(p[i]);

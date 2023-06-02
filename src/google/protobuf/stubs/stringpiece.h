@@ -258,9 +258,11 @@ class PROTOBUF_EXPORT StringPiece {
   // returns {-1, 0, 1}
   int compare(StringPiece x) const {
     size_type min_size = length_ < x.length_ ? length_ : x.length_;
-    int r = memcmp(ptr_, x.ptr_, static_cast<size_t>(min_size));
-    if (r < 0) return -1;
-    if (r > 0) return 1;
+    if (min_size > 0) {
+      int r = memcmp(ptr_, x.ptr_, static_cast<size_t>(min_size));
+      if (r < 0) return -1;
+      if (r > 0) return 1;
+    }
     if (length_ < x.length_) return -1;
     if (length_ > x.length_) return 1;
     return 0;
@@ -283,14 +285,15 @@ class PROTOBUF_EXPORT StringPiece {
   void AppendToString(std::string* target) const;
 
   bool starts_with(StringPiece x) const {
-    return (length_ >= x.length_) &&
-           (memcmp(ptr_, x.ptr_, static_cast<size_t>(x.length_)) == 0);
+    return x.empty() ||
+           (length_ >= x.length_ &&
+            memcmp(ptr_, x.ptr_, static_cast<size_t>(x.length_)) == 0);
   }
 
   bool ends_with(StringPiece x) const {
-    return ((length_ >= x.length_) &&
-            (memcmp(ptr_ + (length_-x.length_), x.ptr_,
-                 static_cast<size_t>(x.length_)) == 0));
+    return x.empty() || (length_ >= x.length_ &&
+                         memcmp(ptr_ + (length_ - x.length_), x.ptr_,
+                                static_cast<size_t>(x.length_)) == 0);
   }
 
   // Checks whether StringPiece starts with x and if so advances the beginning

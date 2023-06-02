@@ -41,6 +41,8 @@
 #include <google/protobuf/testing/googletest.h>
 #include <gtest/gtest.h>
 
+#include <google/protobuf/port_def.inc>
+
 namespace google {
 namespace protobuf {
 namespace {
@@ -73,8 +75,12 @@ TEST(CommonTest, IntMinMaxConstants) {
   EXPECT_EQ(static_cast<uint32>(kint32min), static_cast<uint32>(kint32max) + 1);
   EXPECT_LT(kint64min, kint64max);
   EXPECT_EQ(static_cast<uint64>(kint64min), static_cast<uint64>(kint64max) + 1);
-  EXPECT_EQ(0, kuint32max + 1);
-  EXPECT_EQ(0, kuint64max + 1);
+  EXPECT_EQ(0, []() PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW {
+    return kuint32max + 1;
+  }());
+  EXPECT_EQ(0, []() PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW {
+    return kuint64max + 1;
+  }());
 }
 
 std::vector<std::string> captured_messages_;

@@ -1411,6 +1411,7 @@ inline uint32_t CodedInputStream::ReadTagNoLastTag() {
   return v;
 }
 
+PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW
 inline std::pair<uint32_t, bool> CodedInputStream::ReadTagWithCutoffNoLastTag(
     uint32_t cutoff) {
   // In performance-sensitive code we can expect cutoff to be a compile-time
@@ -1448,11 +1449,7 @@ inline std::pair<uint32_t, bool> CodedInputStream::ReadTagWithCutoffNoLastTag(
   }
   // Slow path
   const uint32_t tag = ReadTagFallback(first_byte_or_zero);
-  // If tag == 0 we want to return { 0, false } so the following overflow is intended.
-  // We use __builtin_add_overflow to appease the sub-overflow UB sanitizer.
-  uint32_t tag_minus_one;
-  __builtin_add_overflow(tag, -1, &tag_minus_one);
-  return std::make_pair(tag, tag_minus_one < cutoff);
+  return std::make_pair(tag, static_cast<uint32_t>(tag - 1) < cutoff);
 }
 
 inline bool CodedInputStream::LastTagWas(uint32_t expected) {
