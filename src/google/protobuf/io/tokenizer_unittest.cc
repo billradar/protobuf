@@ -47,6 +47,8 @@
 #include <google/protobuf/testing/googletest.h>
 #include <gtest/gtest.h>
 
+#include <google/protobuf/port_def.inc>
+
 namespace google {
 namespace protobuf {
 namespace io {
@@ -846,7 +848,9 @@ TEST_F(TokenizerTest, ParseInteger) {
   for (int64_t offset = -1600; offset <= 1600; ++offset) {
     // We make sure to perform an unsigned addition so that we avoid signed
     // overflow, which would be undefined behavior.
-    uint64_t i = 0x7FFFFFFFFFFFFFFFu + static_cast<uint64_t>(offset);
+    uint64_t i = [=]() PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW {
+      return 0x7FFFFFFFFFFFFFFFu + static_cast<uint64_t>(offset);
+    }();
     char decimal[32];
     snprintf(decimal, 32, "%llu", static_cast<unsigned long long>(i));
     if (offset > 0) {
@@ -892,7 +896,9 @@ TEST_F(TokenizerTest, ParseInteger) {
   // and we only need to format the last 4.
   for (int64_t offset = -1600; offset <= 1600; ++offset) {
     {
-      uint64_t i = 18446744073709551615u + offset;
+      uint64_t i = [=]() PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW {
+        return 18446744073709551615u + offset;
+      }();
       char decimal[32];
       snprintf(decimal, 32, "1844674407370955%04llu",
                static_cast<unsigned long long>(1615 + offset));
@@ -908,7 +914,9 @@ TEST_F(TokenizerTest, ParseInteger) {
       }
     }
     {
-      uint64_t i = 01777777777777777777777u + offset;
+      uint64_t i = [=]() PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW {
+        return 01777777777777777777777u + offset;
+      }();
       if (offset > 0) {
         char octal[32];
         snprintf(octal, 32, "0200000000000000000%04llo",
@@ -926,7 +934,9 @@ TEST_F(TokenizerTest, ParseInteger) {
       }
     }
     {
-      uint64_t ui = 0xffffffffffffffffu + offset;
+      uint64_t ui = [=]() PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW {
+        return 0xffffffffffffffffu + offset;
+      }();
       char hex[32];
       if (offset > 0) {
         snprintf(hex, 32, "0x1000000000000%04llx",

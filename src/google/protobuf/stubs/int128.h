@@ -182,6 +182,7 @@ CMP128(<=)
 
 // Unary operators
 
+PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW
 inline uint128 operator-(const uint128& val) {
   const uint64_t hi_flip = ~Uint128High64(val);
   const uint64_t lo_flip = ~Uint128Low64(val);
@@ -317,6 +318,7 @@ inline uint128 operator%(const uint128& lhs, const uint128& rhs) {
   return uint128(lhs) %= rhs;
 }
 
+PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW
 inline uint128& uint128::operator+=(const uint128& b) {
   hi_ += b.hi_;
   uint64_t lolo = lo_ + b.lo_;
@@ -326,6 +328,7 @@ inline uint128& uint128::operator+=(const uint128& b) {
   return *this;
 }
 
+PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW
 inline uint128& uint128::operator-=(const uint128& b) {
   hi_ -= b.hi_;
   if (b.lo_ > lo_)
@@ -334,6 +337,7 @@ inline uint128& uint128::operator-=(const uint128& b) {
   return *this;
 }
 
+PROTOBUF_ATTRIBUTE_NO_SANITIZE_UNSIGNED_OVERFLOW
 inline uint128& uint128::operator*=(const uint128& b) {
   uint64_t a96 = hi_ >> 32;
   uint64_t a64 = hi_ & 0xffffffffu;
