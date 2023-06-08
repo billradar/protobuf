@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f764eb18_043206c2",
+        "filename": "src/google/protobuf/extension_set_unittest.cc",
+        "patchSetId": 1
+      },
+      "lineNbr": 856,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2023-06-08T17:17:41Z",
+      "side": 1,
+      "message": "Should this go upstream?",
+      "revId": "67b86cbb4bcf2083745001fe5f45d493acd1f819",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
