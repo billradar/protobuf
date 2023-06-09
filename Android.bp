@@ -750,13 +750,9 @@ filegroup {
     name: "libprotobuf-test-protos-lite",
     srcs: [
         "src/google/protobuf/map_lite_unittest.proto",
-        "src/google/protobuf/unittest_import.proto",
         "src/google/protobuf/unittest_import_lite.proto",
-        "src/google/protobuf/unittest_import_public.proto",
         "src/google/protobuf/unittest_import_public_lite.proto",
         "src/google/protobuf/unittest_lite.proto",
-        "src/google/protobuf/unittest_proto3.proto",
-        "src/google/protobuf/unittest_proto3_arena.proto",
     ],
     path: "src",
 }
@@ -826,8 +822,6 @@ cc_test {
         "src/google/protobuf/lite_arena_unittest.cc",
         "src/google/protobuf/lite_unittest.cc",
         "src/google/protobuf/map_lite_test_util.cc",
-        "src/google/protobuf/proto3_arena_lite_unittest.cc",
-        "src/google/protobuf/proto3_lite_unittest.cc",
         "src/google/protobuf/test_util_lite.cc",
         ":libprotobuf-test-protos-lite",
     ],
@@ -842,7 +836,6 @@ cc_test {
         "libgmock",
         "libprotobuf-cpp-lite",
     ],
-    whole_static_libs: ["libgtest_main"],
 }
 
 cc_test {
@@ -872,6 +865,8 @@ cc_test {
         "src/google/protobuf/no_field_presence_test.cc",
         "src/google/protobuf/preserve_unknown_enum_test.cc",
         "src/google/protobuf/proto3_arena_unittest.cc",
+        "src/google/protobuf/proto3_arena_lite_unittest.cc",
+        "src/google/protobuf/proto3_lite_unittest.cc",
         "src/google/protobuf/reflection_ops_unittest.cc",
         "src/google/protobuf/reflection_tester.cc",
         "src/google/protobuf/repeated_field_reflection_unittest.cc",
@@ -896,6 +891,7 @@ cc_test {
         "src/google/protobuf/util/type_resolver_util_test.cc",
         "src/google/protobuf/well_known_types_unittest.cc",
         "src/google/protobuf/wire_format_unittest.cc",
+        ":libprotobuf-internal-protos",
         ":libprotobuf-test-protos-full",
     ],
     data: [
@@ -909,7 +905,6 @@ cc_test {
         "libbase",
         "libgmock",
     ],
-    whole_static_libs: ["libgtest_main"],
     shared_libs: ["libprotobuf-cpp-full"],
 }
 
@@ -936,7 +931,6 @@ cc_test {
         "libbase",
         "libgmock",
     ],
-    whole_static_libs: ["libgtest_main"],
     shared_libs: ["libprotobuf-cpp-full"],
 }
 
