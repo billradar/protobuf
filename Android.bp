@@ -506,6 +506,7 @@ java_library_static {
     defaults: ["libprotobuf_errorprone_defaults"],
 
     srcs: [
+        ":libprotobuf-internal-protos",
         "java/core/src/main/java/com/google/protobuf/AbstractMessageLite.java",
         "java/core/src/main/java/com/google/protobuf/AbstractParser.java",
         "java/core/src/main/java/com/google/protobuf/AbstractProtobufList.java",
@@ -614,6 +615,14 @@ java_library_static {
 
     optimize: {
         proguard_flags_files: ["java/lite/proguard.pgcfg"],
+    },
+
+    proto: {
+        type: "lite",
+        local_include_dirs: [
+            "src",
+        ],
+        canonical_path_from_root: false,
     }
 }
 
