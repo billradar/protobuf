@@ -887,6 +887,15 @@
 #pragma GCC diagnostic ignored "-Winvalid-offsetof"
 #endif
 
+// Protobuf uses unsigned modulo arithmetic extensively.
+// Disable unsigned integer overflow sanitization in Protobuf to support clients
+// that want to enable this sanitizer for their Protobuf-using code.
+#if defined(__clang__)
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wpragma-clang-attribute"
+#pragma clang attribute push(__attribute__((no_sanitize("unsigned-integer-overflow"))), apply_to=function)
+#endif
+
 // Silence some MSVC warnings in all our code.
 #ifdef _MSC_VER
 #pragma warning(push)
