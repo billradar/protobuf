@@ -51,3 +51,9 @@ pkg_filegroup(
     ],
     visibility = ["//pkg:__pkg__"],
 )
+
+# BEGIN ANDROID CHANGE
+# Android defines java_library targets in external/protobuf/Android.bp which uses srcs files from this package.
+# Export the files across the package boundary so that the top-level targets can build
+exports_files(glob(["**/*"]))
+# END ANDROID CHANGE
