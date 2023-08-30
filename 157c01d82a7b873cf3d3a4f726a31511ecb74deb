@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c303f6b8_8e07c7ed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2023-08-30T21:04:11Z",
+      "side": 1,
+      "message": "Spoke to Bob offline, and he mentioned that the compliance lint is a warning only, and can be generally disregarded",
+      "revId": "157c01d82a7b873cf3d3a4f726a31511ecb74deb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
