@@ -16,6 +16,24 @@
       "message": "(driveby comment since I was auto-assigned as a reviewer in a sibling CL)\n\nAs an alternative to checking-in a handcrafted target for java, have you tried allowlisting the equivalent soong module in `external/protobuf/Android.bp` for conversion? Do you run into any errors if you do that?",
       "revId": "bd4496b5ef88e655d6e63a80fb0428f55f476366",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ef65959_787eb407",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1960090
+      },
+      "writtenOn": "2023-09-08T04:35:19Z",
+      "side": 1,
+      "message": "`java_lite_proto_library` is a java_library_host that has both .java files and .proto files as srcs. Current bp2build logic(without the handcrafted BUILD) wraps the .proto files in an `java_lite_proto_library` as a `dep`([here](https://source.corp.google.com/h/android/platform/superproject/main/+/main:build/soong/bp2build/java_proto_conversion_test.go;l\u003d103)). But we really need the .proto files work as `srcs` in this case. Instead of modifying bp2build logic and invalidating the modules already converted, it should be good to have a handcrafted target only for `java_lite_proto_library`, like python.",
+      "parentUuid": "4a6379ff_eba34efc",
+      "revId": "bd4496b5ef88e655d6e63a80fb0428f55f476366",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
