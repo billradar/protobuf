@@ -32,6 +32,7 @@ if (NOT TARGET absl::strings)
   endif ()
 endif ()
 target_link_libraries(utf8_validity PUBLIC absl::strings)
+target_include_directories(utf8_validity PUBLIC .)
 
 # Configure tests.
 if (utf8_range_ENABLE_TESTS)
