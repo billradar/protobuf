@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 //
@@ -658,3 +659,5 @@ public class LiteralByteStringTest {
     assertWithMessage("Should get an equal ByteString back").that(o).isEqualTo(stringUnderTest);
   }
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

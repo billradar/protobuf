@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 # Protocol Buffers - Google's data interchange format
 # Copyright 2008 Google Inc.  All rights reserved.
 #
@@ -99,3 +100,5 @@ class EnumTypeWrapper(object):
       pass  # fall out to break exception chaining
     raise AttributeError('Enum {} has no value defined for name {!r}'.format(
         self._enum_type.name, name))
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

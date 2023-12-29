@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 //
@@ -126,3 +127,5 @@ public abstract class AbstractProto3SchemaTest extends AbstractSchemaTest<Proto3
     return Proto3Message.newBuilder();
   }
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

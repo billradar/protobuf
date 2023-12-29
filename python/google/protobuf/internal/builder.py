@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 # Protocol Buffers - Google's data interchange format
 # Copyright 2008 Google Inc.  All rights reserved.
 #
@@ -116,3 +117,5 @@ def BuildServices(file_des, module_name, module):
     module[stub_name] = service_reflection.GeneratedServiceStubType(
         stub_name, (module[name],),
         dict(DESCRIPTOR=service, __module__=module_name))
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

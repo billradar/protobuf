@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 //
@@ -352,3 +353,5 @@ extern template bool CheckAndGetInteger<uint64>(PyObject*, uint64*);
 }  // namespace google
 
 #endif  // GOOGLE_PROTOBUF_PYTHON_CPP_MESSAGE_H__
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

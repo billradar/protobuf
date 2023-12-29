@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 <?php
 
 require_once('test_base.php');
@@ -553,3 +554,5 @@ class MapFieldTest extends TestBase {
     //     $this->assertLessThan($start, $end);
     // }
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

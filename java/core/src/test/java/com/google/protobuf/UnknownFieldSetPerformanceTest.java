@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 //
@@ -53,3 +54,5 @@ public final class UnknownFieldSetPerformanceTest {
     assertThat(fieldSet.getField(100000).getFixed32List().get(0)).isEqualTo(100000);
   }
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

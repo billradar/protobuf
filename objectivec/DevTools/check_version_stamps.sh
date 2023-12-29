@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 #!/bin/bash -eu
 
 # This script checks that the runtime version number constant in the compiler
@@ -56,3 +57,5 @@ check_constant() {
 check_constant GOOGLE_PROTOBUF_OBJC_VERSION
 
 # Success
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)
