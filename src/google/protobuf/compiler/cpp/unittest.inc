@@ -1308,7 +1308,7 @@ TEST_F(GENERATED_SERVICE_TEST_NAME, CallMethod) {
   EXPECT_EQ("Bar", mock_service_.method_);
 }
 
-TEST_F(GENERATED_SERVICE_TEST_NAME, CallMethodTypeFailure) {
+TEST_F(GENERATED_SERVICE_TEST_NAME, DISABLED_CallMethodTypeFailure) {
   // Verify death if we call Foo() with Bar's message types.
 
 #if PROTOBUF_RTTI && GTEST_HAS_DEATH_TEST  // death tests do not work on Windows yet

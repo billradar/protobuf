@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 *.bundle
 tags
 .idea/
@@ -13,3 +14,5 @@ ext/google/protobuf_c/third_party/utf8_range/range2-neon.c
 ext/google/protobuf_c/third_party/utf8_range/naive.c
 ext/google/protobuf_c/third_party/utf8_range/LICENSE
 lib/google/protobuf/*_pb.rb
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

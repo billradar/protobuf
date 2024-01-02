@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 #!/usr/bin/env python3
 # Protocol Buffers - Google's data interchange format
 # Copyright 2008 Google Inc.  All rights reserved.
@@ -184,3 +185,5 @@ while True:
     sys.stderr.write("conformance_python: received EOF from test runner " +
                      "after %s tests, exiting\n" % (test_count))
     sys.exit(0)
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

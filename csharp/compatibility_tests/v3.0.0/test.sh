@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 #!/bin/bash
 
 function run_test() {
@@ -80,3 +81,5 @@ run_test "./old_protoc" "$PROTOC"
 rm old_protoc
 rm keys -r
 rm src/Google.Protobuf -r
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

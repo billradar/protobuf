@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 #!/bin/bash -eu
 # Invoked by the Xcode projects to build the protos needed for the unittests.
 
@@ -134,3 +135,5 @@ find "${OUTPUT_DIR}" \
   --proto_path=.                                                            \
   --proto_path=src                                                          \
   "${OBJC_TEST_PROTO_FILES[@]}"
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

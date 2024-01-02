@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 #!/bin/bash
 
 set -ex
@@ -33,3 +34,5 @@ if [ "$1" = "--aggregate_metadata" ]; then
 fi
 
 echo "Generated test protos from tests/proto -> tmp"
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

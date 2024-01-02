@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 <?php
 
 # phpunit has memory leak by itself. Thus, it cannot be used to test memory leak.
@@ -176,3 +177,5 @@ $m->mergeFromJsonString(
 assert("type.googleapis.com/foo.TestMessage" ===
        $m->getAny()->getTypeUrl());
 assert("0801" === bin2hex($m->getAny()->getValue()));
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

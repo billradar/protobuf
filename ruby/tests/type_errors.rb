@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 #!/usr/bin/ruby
 
 # generated_code.rb is in the same directory as this test.
@@ -171,3 +172,5 @@ class TestTypeErrors < Test::Unit::TestCase
     assert_equal message, err.message
   end
 end
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)
