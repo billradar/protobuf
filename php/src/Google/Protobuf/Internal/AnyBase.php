@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 <?php
 
 namespace Google\Protobuf\Internal;
@@ -84,3 +85,5 @@ class AnyBase extends \Google\Protobuf\Internal\Message
         return $this->type_url === $type_url;
     }
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

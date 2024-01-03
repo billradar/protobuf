@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 # Protocol Buffers - Google's data interchange format
 # Copyright 2008 Google Inc.  All rights reserved.
 #
@@ -152,3 +153,5 @@ def _ExtractSymbols(desc_proto, package):
       yield symbol
   for enum_type in desc_proto.enum_type:
     yield '.'.join((message_name, enum_type.name))
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 //
@@ -51,3 +52,5 @@ message TestUnpackedTypes {
   repeated bool repeated_bool = 13 [packed = false];
   repeated TestAllTypes.NestedEnum repeated_nested_enum = 14 [packed = false];
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 //
@@ -95,3 +96,5 @@ public class DiscardUnknownFieldsTest {
   private static final ByteString payload =
       TestUtilLite.getAllLiteSetBuilder().build().toByteString();
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

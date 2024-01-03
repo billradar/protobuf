@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6b5d8d Updating version.json and repo version numbers to: 25.0)
 ﻿Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 15
 VisualStudioVersion = 15.0.26114.2
@@ -52,3 +53,5 @@ Global
 		SolutionGuid = {7B06C87B-83E1-4F5F-A0DD-6E9AFAC03DAC}
 	EndGlobalSection
 EndGlobal
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)
