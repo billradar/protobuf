@@ -1214,6 +1214,9 @@ class Map : private internal::KeyMapBase<internal::KeyForBase<Key>> {
                     !std::is_reference<key_type>::value,
                 "We do not support reference types.");
   static constexpr PROTOBUF_ALWAYS_INLINE void StaticValidityCheck() {
+// Clang-cl with msvc really does not like this.
+// See https://github.com/protocolbuffers/protobuf/issues/10159 for details.
+#if !defined(PROTOBUF_USE_DLLS) && !defined(_MSC_VER)
     static_assert(alignof(internal::NodeBase) >= alignof(mapped_type),
                   "Alignment of mapped type is too high.");
     static_assert(
@@ -1229,6 +1232,7 @@ class Map : private internal::KeyMapBase<internal::KeyForBase<Key>> {
                       internal::is_internal_map_value_type<mapped_type>>::value,
                   "We only support scalar, Message, and designated internal "
                   "mapped types.");
+#endif
   }
 
   template <typename P>
