@@ -3,7 +3,7 @@ set(protoc_files
 )
 
 add_executable(protoc ${protoc_files} ${protobuf_version_rc_file})
-target_link_libraries(protoc
+target_link_libraries(protoc PRIVATE
   libprotoc
   libprotobuf
   ${protobuf_ABSL_USED_TARGETS}
