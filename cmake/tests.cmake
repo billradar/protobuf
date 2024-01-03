@@ -11,7 +11,7 @@ set(lite_test_protos
   ${protobuf_lite_test_protos_files}
 )
 
-set(tests_protos
+set(protobuf_tests_protos
   ${protobuf_test_protos_files}
   ${compiler_test_protos_files}
   ${util_test_protos_files}
@@ -37,10 +37,10 @@ foreach(proto_file ${lite_test_protos})
   set(lite_test_proto_files ${lite_test_proto_files} ${pb_src} ${pb_hdr})
 endforeach(proto_file)
 
-set(tests_proto_files)
-foreach(proto_file ${tests_protos})
+set(protobuf_tests_proto_files)
+foreach(proto_file ${protobuf_tests_protos})
   compile_proto_file(${proto_file})
-  set(tests_proto_files ${tests_proto_files} ${pb_src} ${pb_hdr})
+  set(protobuf_tests_proto_files ${protobuf_tests_proto_files} ${pb_src} ${pb_hdr})
 endforeach(proto_file)
 
 set(common_test_files
@@ -51,7 +51,7 @@ set(common_test_files
   ${common_test_srcs}
 )
 
-set(tests_files
+set(protobuf_tests_files
   ${protobuf_test_files}
   ${compiler_test_files}
   ${annotation_test_util_srcs}
@@ -66,9 +66,9 @@ if(protobuf_ABSOLUTE_TEST_PLUGIN_PATH)
 endif()
 
 if(MINGW)
-  set_source_files_properties(${tests_files} PROPERTIES COMPILE_FLAGS "-Wno-narrowing")
+  set_source_files_properties(${protobuf_tests_files} PROPERTIES COMPILE_FLAGS "-Wno-narrowing")
 
-  # required for tests on MinGW Win64
+  # required for protobuf_tests on MinGW Win64
   if (CMAKE_SIZEOF_VOID_P EQUAL 8)
     set(CMAKE_EXE_LINKER_FLAGS "${CMAKE_EXE_LINKER_FLAGS} -Wl,--stack,16777216")
     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wa,-mbig-obj")
@@ -85,17 +85,17 @@ else()
   set(protobuf_GTEST_ARGS)
 endif()
 
-add_executable(tests
-  ${tests_files}
+add_executable(protobuf_tests
+  ${protobuf_tests_files}
   ${common_test_files}
-  ${tests_proto_files}
+  ${protobuf_tests_proto_files}
 )
 if (MSVC)
-  target_compile_options(tests PRIVATE
+  target_compile_options(protobuf_tests PRIVATE
     /wd4146 # unary minus operator applied to unsigned type, result still unsigned
   )
 endif()
-target_link_libraries(tests
+target_link_libraries(protobuf_tests
   ${protobuf_LIB_PROTOC}
   ${protobuf_LIB_PROTOBUF}
   ${protobuf_ABSL_USED_TARGETS}
@@ -134,29 +134,34 @@ target_link_libraries(test_plugin
   GTest::gmock
 )
 
-add_executable(lite-test
-  ${protobuf_lite_test_files}
-  ${lite_test_util_srcs}
-  ${lite_test_proto_files}
-)
-target_link_libraries(lite-test
-  ${protobuf_LIB_PROTOBUF_LITE}
-  ${protobuf_ABSL_USED_TARGETS}
-  ${protobuf_ABSL_USED_TEST_TARGETS}
-  GTest::gmock_main
-)
+if (TARGET ${protobuf_LIB_PROTOBUF_LITE})
+  add_executable(lite-test
+    ${protobuf_lite_test_files}
+    ${lite_test_util_srcs}
+    ${lite_test_proto_files}
+  )
+  target_link_libraries(lite-test
+    ${protobuf_LIB_PROTOBUF_LITE}
+    ${protobuf_ABSL_USED_TARGETS}
+    ${protobuf_ABSL_USED_TEST_TARGETS}
+    GTest::gmock_main
+  )
 
-add_test(NAME lite-test
-  COMMAND lite-test ${protobuf_GTEST_ARGS}
-  WORKING_DIRECTORY ${protobuf_SOURCE_DIR})
+  add_test(NAME lite-test
+    COMMAND lite-test ${protobuf_GTEST_ARGS}
+    WORKING_DIRECTORY ${protobuf_SOURCE_DIR})
+endif()
+
 
 add_custom_target(full-test
-  COMMAND tests
-  DEPENDS tests lite-test fake_plugin test_plugin
+  COMMAND protobuf_tests
+  DEPENDS protobuf_tests
+  # lite-test
+  fake_plugin test_plugin
   WORKING_DIRECTORY ${protobuf_SOURCE_DIR})
 
 add_test(NAME full-test
-  COMMAND tests ${protobuf_GTEST_ARGS}
+  COMMAND protobuf_tests ${protobuf_GTEST_ARGS}
   WORKING_DIRECTORY ${protobuf_SOURCE_DIR})
 
 # For test purposes, remove headers that should already be installed.  This
@@ -170,7 +175,7 @@ file(GLOB_RECURSE _local_hdrs
   "${PROJECT_SOURCE_DIR}/src/*.h"
   "${PROJECT_SOURCE_DIR}/src/*.inc")
 
-# Exclude the bootstrapping that are directly used by tests.
+# Exclude the bootstrapping that are directly used by protobuf_tests.
 set(_exclude_hdrs
   "${protobuf_SOURCE_DIR}/src/google/protobuf/cpp_features.pb.h"
   "${protobuf_SOURCE_DIR}/src/google/protobuf/descriptor.pb.h"
