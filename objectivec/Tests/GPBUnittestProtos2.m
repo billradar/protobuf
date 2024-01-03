@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (093e25 Updating version.json and repo version numbers to: 24.0)
 // Protocol Buffers - Google's data interchange format
 // Copyright 2016 Google Inc.  All rights reserved.
 // https://developers.google.com/protocol-buffers/
@@ -32,3 +33,5 @@
 // generated with the extra #imports needed to pull in the indirect Root class
 // used in its Root registry.
 #import "objectivec/Tests/UnittestExtensionChainF.pbobjc.m"
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)
