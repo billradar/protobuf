@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (093e25 Updating version.json and repo version numbers to: 24.0)
 #!/usr/bin/ruby
 
 require 'google/protobuf'
@@ -36,3 +37,5 @@ module StressTest
     end
   end
 end
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

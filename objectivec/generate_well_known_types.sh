@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (093e25 Updating version.json and repo version numbers to: 24.0)
 #!/bin/bash
 
 # Run this script to regenerate *.pbobjc.{h,m} for the well known types after
@@ -79,3 +80,5 @@ if [[ "${DID_COPY}" == 0 ]]; then
   echo "INFO: Generated source for WellKnownTypes is current."
   exit 0
 fi
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

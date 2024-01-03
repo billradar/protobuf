@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (093e25 Updating version.json and repo version numbers to: 24.0)
 """
 Generates a side-car JUnit suite test runner class for each
 input src.
@@ -70,3 +71,5 @@ def junit_tests(name, srcs, data = [], deps = [], package_name = "com.google.pro
         name = name,
         tests = test_names,
     )
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (093e25 Updating version.json and repo version numbers to: 24.0)
 #!/usr/bin/ruby
 
 require 'test/unit'
@@ -240,3 +241,5 @@ class TestWellKnownTypes < Test::Unit::TestCase
     assert_equal Google::Protobuf::ListValue.from_a([1, 2, 3]), pb.list_value
   end
 end
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)
