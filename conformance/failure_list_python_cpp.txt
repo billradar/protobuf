@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (093e25 Updating version.json and repo version numbers to: 24.0)
 # This is the list of conformance tests that are known to fail for the
 # Python/C++ implementation right now.  These should be fixed.
 #
@@ -9,3 +10,5 @@
 Recommended.Proto3.JsonInput.IgnoreUnknownEnumStringValueInMapValue.ProtobufOutput
 Recommended.Proto3.JsonInput.IgnoreUnknownEnumStringValueInOptionalField.ProtobufOutput
 Recommended.Proto3.JsonInput.IgnoreUnknownEnumStringValueInRepeatedField.ProtobufOutput
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)
