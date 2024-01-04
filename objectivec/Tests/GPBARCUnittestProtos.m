@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (093e25 Updating version.json and repo version numbers to: 24.0)
 #if !defined(__has_feature) || !__has_feature(objc_arc)
 #error "This file requires ARC support."
 #endif
@@ -47,3 +48,5 @@
 #import "objectivec/Tests/UnittestPreserveUnknownEnum.pbobjc.h"
 #import "objectivec/Tests/UnittestRuntimeProto2.pbobjc.h"
 #import "objectivec/Tests/UnittestRuntimeProto3.pbobjc.h"
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (093e25 Updating version.json and repo version numbers to: 24.0)
 @ECHO OFF
 
 pushd %~dp0
@@ -33,3 +34,5 @@ goto end
 
 :end
 popd
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

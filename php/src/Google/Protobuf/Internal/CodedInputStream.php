@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (093e25 Updating version.json and repo version numbers to: 24.0)
 <?php
 
 // Protocol Buffers - Google's data interchange format
@@ -379,3 +380,5 @@ class CodedInputStream
         return $this->current_limit - $this->current;
     }
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)
