@@ -27,6 +27,7 @@ exports_files(["LICENSE"])
 cc_library(
     name = "protobuf_lite",
     srcs = [
+        "config/config.h",
         # AUTOGEN(protobuf_lite_srcs)
         "src/google/protobuf/any_lite.cc",
         "src/google/protobuf/arena.cc",
@@ -66,7 +67,10 @@ cc_library(
         "src/google/protobuf/**/*.inc",
     ]),
     copts = COPTS,
-    includes = ["src/"],
+    includes = [
+        "src/",
+        "config/",
+    ],
     linkopts = LINK_OPTS,
     visibility = ["//visibility:public"],
 )
