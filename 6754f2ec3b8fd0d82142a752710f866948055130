@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "50fa5fa2_7ff4e2a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000701
+      },
+      "writtenOn": "2024-02-12T20:02:31Z",
+      "side": 1,
+      "message": "Do you want to add yourself to OWNERS in this project?",
+      "revId": "6754f2ec3b8fd0d82142a752710f866948055130",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
