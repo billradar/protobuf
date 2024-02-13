@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0576c59_c445136d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1121838
+      },
+      "writtenOn": "2024-02-13T00:12:08Z",
+      "side": 1,
+      "message": "If possible, https://github.com/bazelbuild/bazel/issues/21307 is a better option.",
+      "revId": "28acffbac6aaf327c9a59c1d2b68a8c508d69e40",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
