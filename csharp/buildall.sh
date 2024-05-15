@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 #!/bin/bash
 
 CONFIG=Release
@@ -15,3 +16,5 @@ echo Running tests.
 # run Mono explicitly. However, we don't have any differences between
 # the .NET 4.5 and netstandard2.1 assemblies.
 dotnet test -c $CONFIG -f net6.0 $SRC/Google.Protobuf.Test/Google.Protobuf.Test.csproj
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

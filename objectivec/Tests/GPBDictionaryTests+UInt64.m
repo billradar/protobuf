@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 // Protocol Buffers - Google's data interchange format
 // Copyright 2015 Google Inc.  All rights reserved.
 //
@@ -3634,3 +3635,5 @@ static BOOL TestingEnum_IsValidValue(int32_t value) {
 @end
 
 //%PDDM-EXPAND-END TEST_FOR_POD_KEY(UInt64, uint64_t, 31ULL, 32ULL, 33ULL, 34ULL)
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

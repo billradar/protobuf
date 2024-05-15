@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 <?php
 
 define("GOOGLE_INTERNAL_NAMESPACE", "Google\\Protobuf\\Internal\\");
@@ -19,3 +20,5 @@ function protobuf_autoloader($class) {
 }
 
 spl_autoload_register('protobuf_autoloader');
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

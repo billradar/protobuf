@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 #if !defined(__has_feature) || !__has_feature(objc_arc)
 #error "This file requires ARC support."
 #endif
@@ -24,3 +25,5 @@
 #import "objectivec/Tests/UnittestPreserveUnknownEnum.pbobjc.h"
 #import "objectivec/Tests/UnittestRuntimeProto2.pbobjc.h"
 #import "objectivec/Tests/UnittestRuntimeProto3.pbobjc.h"
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

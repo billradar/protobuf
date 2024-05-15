@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 This directory contains the Ruby extension that implements Protocol Buffers
 functionality in Ruby.
 
@@ -141,3 +142,5 @@ pre, ...) slightly differently, and we avoid hyphens. In more detail:
 These rules are designed to work with the sorting rules for
 [Gem::Version](http://ruby-doc.org/stdlib-2.0/libdoc/rubygems/rdoc/Gem/Version.html):
 release numbers should sort in actual release order.
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 <?php
 
 namespace Google\Protobuf\Internal;
@@ -84,3 +85,5 @@ class AnyBase extends \Google\Protobuf\Internal\Message
         return $this->type_url === $type_url;
     }
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

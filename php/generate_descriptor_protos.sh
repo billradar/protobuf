@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 #!/usr/bin/env bash
 
 # Run this script to regenerate descriptor protos after the protocol compiler
@@ -35,3 +36,5 @@ $PROTOC --php_out=internal_generate_c_wkt:../php/src \
   google/protobuf/timestamp.proto \
   google/protobuf/wrappers.proto
 popd
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

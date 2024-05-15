@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 #!/bin/bash -eu
 # Invoked by the Xcode projects to build the protos needed for the unittests.
 
@@ -134,3 +135,5 @@ find "${OUTPUT_DIR}" \
   --proto_path=.                                                            \
   --proto_path=src                                                          \
   "${OBJC_TEST_PROTO_FILES[@]}"
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

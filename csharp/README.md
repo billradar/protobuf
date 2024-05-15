@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 This directory contains the C# Protocol Buffers runtime library.
 
 Usage
@@ -81,3 +82,5 @@ special support in the new code
 - The old project supported some older platforms (such as older
 versions of Silverlight) which are not currently supported in the
 new project
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

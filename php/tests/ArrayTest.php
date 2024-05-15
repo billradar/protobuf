@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 <?php
 
 require_once('test_base.php');
@@ -683,3 +684,5 @@ class ArrayTest extends TestBase
         $this->assertCount(0, $arr);
     }
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

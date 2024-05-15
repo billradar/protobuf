@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 //
@@ -53,3 +54,5 @@ public final class UnknownFieldSetPerformanceTest {
     assertThat(fieldSet.getField(100000).getFixed32List().get(0)).isEqualTo(100000);
   }
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

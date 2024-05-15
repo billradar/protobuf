@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 #!/bin/bash
 
 function run_test() {
@@ -80,3 +81,5 @@ run_test "./old_protoc" "$PROTOC"
 rm old_protoc
 rm keys -r
 rm src/Google.Protobuf -r
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

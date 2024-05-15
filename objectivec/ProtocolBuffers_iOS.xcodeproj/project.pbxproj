@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 // !$*UTF8*$!
 {
 	archiveVersion = 1;
@@ -1142,3 +1143,5 @@
 	};
 	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 //
@@ -15,3 +16,5 @@ int main(int argc, char *argv[]) {
   return google::protobuf::ForkPipeRunner::Run(
       argc, argv, {&binary_and_json_suite, &text_format_suite});
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 <?php
 
 // Protocol Buffers - Google's data interchange format
@@ -25,3 +26,5 @@ class RawInputStream
     }
 
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

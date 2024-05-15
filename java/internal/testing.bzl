@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 """
 Generates a side-car JUnit suite test runner class for each
 input src.
@@ -70,3 +71,5 @@ def junit_tests(name, srcs, data = [], deps = [], package_name = "com.google.pro
         name = name,
         tests = test_names,
     )
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

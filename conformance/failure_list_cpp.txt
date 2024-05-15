@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 # This is the list of conformance tests that are known to fail for the C++
 # implementation right now.  These should be fixed.
 #
@@ -105,3 +106,5 @@ Recommended.Proto2.JsonInput.TrailingCommaInAnObject
 Recommended.Proto2.JsonInput.TrailingCommaInAnObjectWithNewlines
 Recommended.Proto2.JsonInput.TrailingCommaInAnObjectWithSpace
 Recommended.Proto2.JsonInput.TrailingCommaInAnObjectWithSpaceCommaSpace
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

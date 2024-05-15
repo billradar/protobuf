@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 <?php
 
 require_once('test_base.php');
@@ -553,3 +554,5 @@ class MapFieldTest extends TestBase {
     //     $this->assertLessThan($start, $end);
     // }
 }
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

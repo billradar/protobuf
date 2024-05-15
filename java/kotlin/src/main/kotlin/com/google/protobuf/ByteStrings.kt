@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 // https://developers.google.com/protocol-buffers/
@@ -51,3 +52,5 @@ fun ByteArray.toByteString(): ByteString = ByteString.copyFrom(this)
 
 /** Copies the remaining bytes from this [ByteBuffer] to a [ByteString]. */
 fun ByteBuffer.toByteString(): ByteString = ByteString.copyFrom(this)
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

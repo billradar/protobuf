@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 .. Protocol Buffers documentation master file, created by
    sphinx-quickstart on Thu Aug 15 13:56:43 2019.
    You can adapt this file completely to your liking, but it should at least
@@ -62,3 +63,5 @@ Indices and tables
 
 * :ref:`genindex`
 * :ref:`modindex`
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

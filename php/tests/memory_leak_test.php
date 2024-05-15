@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 <?php
 
 # phpunit has memory leak by itself. Thus, it cannot be used to test memory leak.
@@ -176,3 +177,5 @@ $m->mergeFromJsonString(
 assert("type.googleapis.com/foo.TestMessage" ===
        $m->getAny()->getTypeUrl());
 assert("0801" === bin2hex($m->getAny()->getValue()));
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 # Protocol Buffers - Google's data interchange format
 # Copyright 2008 Google Inc.  All rights reserved.
 #
@@ -104,3 +105,5 @@ def CUnescape(text: str) -> bytes:
   result = result.encode('utf-8').decode('unicode_escape')
   # Convert Latin-1 text back to a byte string (latin-1 codec also works here).
   return result.encode('latin-1')
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

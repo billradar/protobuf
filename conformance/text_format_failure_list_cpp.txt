@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 Recommended.Proto3.TextFormatInput.StringLiteralLongUnicodeEscapeSurrogateFirstOnlyBytes
 Recommended.Editions_Proto3.TextFormatInput.StringLiteralLongUnicodeEscapeSurrogateFirstOnlyBytes
 Recommended.Proto3.TextFormatInput.StringLiteralLongUnicodeEscapeSurrogateFirstOnlyString
@@ -38,3 +39,5 @@ Required.Proto3.TextFormatInput.StringLiteralLongUnicodeEscapeTooLargeBytes
 Required.Editions_Proto3.TextFormatInput.StringLiteralLongUnicodeEscapeTooLargeBytes
 Required.Proto3.TextFormatInput.StringLiteralLongUnicodeEscapeTooLargeString
 Required.Editions_Proto3.TextFormatInput.StringLiteralLongUnicodeEscapeTooLargeString
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

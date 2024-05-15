@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 #!/usr/bin/ruby
 
 require 'test/unit'
@@ -240,3 +241,5 @@ class TestWellKnownTypes < Test::Unit::TestCase
     assert_equal Google::Protobuf::ListValue.from_a([1, 2, 3]), pb.list_value
   end
 end
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 This directory contains the Protocol Buffers runtime implementation via both a
 pure PHP package and a native c extension. The pure PHP package is intended to
 provide usability to wider range of PHP platforms, while the c extension is
@@ -135,3 +136,5 @@ If you want to use gdb to debug the c extension, you can do:
 ```
 ./gdb_test.sh
 ```
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

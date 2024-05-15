@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 #!/bin/bash
 
 # Run this script to regenerate *.pbobjc.{h,m} for the well known types after
@@ -79,3 +80,5 @@ if [[ "${DID_COPY}" == 0 ]]; then
   echo "INFO: Generated source for WellKnownTypes is current."
   exit 0
 fi
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)

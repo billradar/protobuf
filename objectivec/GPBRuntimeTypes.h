@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
 // Protocol Buffers - Google's data interchange format
 // Copyright 2008 Google Inc.  All rights reserved.
 //
@@ -126,3 +127,5 @@ typedef struct GPBExtensionRange {
  reference `objc_class`, so we have defined our own.
 */
 typedef struct GPBObjcClass_t GPBObjcClass_t;
+=======
+>>>>>>> BRANCH (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)
