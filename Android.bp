@@ -263,6 +263,7 @@ cc_library {
         },
     },
     apex_available: [
+        "//apex_available:anyapex",
         "//apex_available:platform",
         "com.android.appsearch",
         "com.android.virt",
@@ -619,7 +620,7 @@ java_library_static {
 
     optimize: {
         proguard_flags_files: ["java/lite/proguard.pgcfg"],
-    }
+    },
 }
 
 // Java lite library (compatibility for old host-side users)
