@@ -264,8 +264,7 @@ cc_library {
     },
     apex_available: [
         "//apex_available:platform",
-        "com.android.appsearch",
-        "com.android.virt",
+        "//apex_available:anyapex",
     ],
     min_sdk_version: "29",
 }
