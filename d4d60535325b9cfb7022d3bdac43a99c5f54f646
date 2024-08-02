@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "68458f86_1b9c975b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1890476
+      },
+      "writtenOn": "2024-08-02T18:41:23Z",
+      "side": 1,
+      "message": "Is it duplicate of aosp/3166945 ?",
+      "revId": "d4d60535325b9cfb7022d3bdac43a99c5f54f646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
