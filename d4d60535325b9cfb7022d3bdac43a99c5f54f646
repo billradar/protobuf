@@ -16,6 +16,24 @@
       "message": "Is it duplicate of aosp/3166945 ?",
       "revId": "d4d60535325b9cfb7022d3bdac43a99c5f54f646",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b2aedbe_11793113",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3096390
+      },
+      "writtenOn": "2024-08-05T01:16:05Z",
+      "side": 1,
+      "message": "Yes closing this one.",
+      "parentUuid": "68458f86_1b9c975b",
+      "revId": "d4d60535325b9cfb7022d3bdac43a99c5f54f646",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
