@@ -34,6 +34,24 @@
       "parentUuid": "3540d23a_b633e259",
       "revId": "141848fa76f4757c9f264496be89e092143b9b51",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "314b109e_ac0629a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3096390
+      },
+      "writtenOn": "2024-08-06T10:20:47Z",
+      "side": 1,
+      "message": "Actually when I was looking for code link to send to you, I found the proto descriptors are actually parsed separately on host (not by Soong module). Let me try using lite protobuf and come back.",
+      "parentUuid": "1c306076_1d76c739",
+      "revId": "141848fa76f4757c9f264496be89e092143b9b51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
