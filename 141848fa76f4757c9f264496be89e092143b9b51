@@ -16,6 +16,24 @@
       "message": "What\u0027s the rationale for this? Device code should not be using full protobuf",
       "revId": "141848fa76f4757c9f264496be89e092143b9b51",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c306076_1d76c739",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3096390
+      },
+      "writtenOn": "2024-08-06T10:06:26Z",
+      "side": 1,
+      "message": "Hi Joe, in our project we do need the proto descriptors that the lite protobuf couldn\u0027t provide. (I\u0027ll send related design and code to you via email.)",
+      "parentUuid": "3540d23a_b633e259",
+      "revId": "141848fa76f4757c9f264496be89e092143b9b51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
