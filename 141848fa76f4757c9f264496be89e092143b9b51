@@ -52,6 +52,24 @@
       "parentUuid": "1c306076_1d76c739",
       "revId": "141848fa76f4757c9f264496be89e092143b9b51",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39449771_558f4f00",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3096390
+      },
+      "writtenOn": "2024-08-07T06:33:26Z",
+      "side": 1,
+      "message": "After triple check, we do need getting descriptors at runtime on device (although we also have a separate parser which parses protos on host). Links and context have been sent to joeo@ via email.",
+      "parentUuid": "314b109e_ac0629a5",
+      "revId": "141848fa76f4757c9f264496be89e092143b9b51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
