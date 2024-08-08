@@ -70,6 +70,24 @@
       "parentUuid": "314b109e_ac0629a5",
       "revId": "141848fa76f4757c9f264496be89e092143b9b51",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "116c0fd1_91b837a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3096390
+      },
+      "writtenOn": "2024-08-08T09:51:24Z",
+      "side": 1,
+      "message": "joeo@ shared that the full protobuf library has long been deemed too heavy for android and our project happens to be revisiting the reflection design so we decided to put this CL on hold until we finalize the reflection design and still need the full one.",
+      "parentUuid": "39449771_558f4f00",
+      "revId": "141848fa76f4757c9f264496be89e092143b9b51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
