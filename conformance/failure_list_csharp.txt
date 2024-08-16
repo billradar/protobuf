@@ -1,0 +1,18 @@
+<<<<<<< HEAD   (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)
+=======
+Recommended.Proto2.JsonInput.FieldNameExtension.Validator
+Recommended.Proto2.JsonInput.BytesFieldBase64Url.JsonOutput
+Recommended.Proto2.JsonInput.BytesFieldBase64Url.ProtobufOutput
+Recommended.Proto3.JsonInput.BytesFieldBase64Url.JsonOutput
+Recommended.Proto3.JsonInput.BytesFieldBase64Url.ProtobufOutput
+Required.Proto2.JsonInput.OneofFieldNullFirst.JsonOutput
+Required.Proto2.JsonInput.OneofFieldNullFirst.ProtobufOutput
+Required.Proto2.JsonInput.OneofFieldNullSecond.JsonOutput
+Required.Proto2.JsonInput.OneofFieldNullSecond.ProtobufOutput
+Required.Proto3.JsonInput.OneofFieldNullFirst.JsonOutput
+Required.Proto3.JsonInput.OneofFieldNullFirst.ProtobufOutput
+Required.Proto3.JsonInput.OneofFieldNullSecond.JsonOutput
+Required.Proto3.JsonInput.OneofFieldNullSecond.ProtobufOutput
+Recommended.Proto3.ValueRejectInfNumberValue.JsonOutput
+Recommended.Proto3.ValueRejectNanNumberValue.JsonOutput
+>>>>>>> BRANCH (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)

@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)
 #!/bin/bash
 
 set -ex
@@ -17,3 +18,5 @@ bash kokoro/release/ruby/macos/ruby/ruby_build_environment.sh
 
 # build artifacts
 bash kokoro/release/ruby/macos/ruby/ruby_build.sh
+=======
+>>>>>>> BRANCH (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
