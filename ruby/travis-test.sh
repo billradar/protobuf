@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)
 #!/usr/bin/env bash
 
 # Exit on any error.
@@ -34,3 +35,5 @@ test_version() {
 }
 
 test_version $1
+=======
+>>>>>>> BRANCH (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
