@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)
 #!/bin/bash
 
 set -ex
@@ -122,3 +123,5 @@ done
 set +x
 rvm use 2.7.0
 set -x
+=======
+>>>>>>> BRANCH (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)

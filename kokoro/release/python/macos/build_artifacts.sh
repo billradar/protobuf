@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (30fff2 Merge "Remove obsolete JavaScript generator" into emu-master)
 #!/bin/bash
 
 set -ex
@@ -68,3 +69,5 @@ build_artifact_version 3.7
 build_artifact_version 3.8
 build_artifact_version 3.9
 build_artifact_version 3.10
+=======
+>>>>>>> BRANCH (5f1e1d Merge pull request #16332 from protocolbuffers/26.x-20240327)
