@@ -86,7 +86,7 @@ def GenProto(source, require=True):
           'or install the binary package.\n')
       sys.exit(-1)
 
-    protoc_command = [protoc, '-I../src', '-I.', '--python_out=.', source]
+    protoc_command = [protoc, '-I../src', '-I.', f'--python_out={os.path.join(os.environ["TOP"], "out/build")}/.', source]
     if subprocess.call(protoc_command) != 0:
       sys.exit(-1)
 
