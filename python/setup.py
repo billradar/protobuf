@@ -38,7 +38,8 @@ elif os.path.exists('../vsprojects/Debug/protoc.exe'):
 elif os.path.exists('../vsprojects/Release/protoc.exe'):
   protoc = '../vsprojects/Release/protoc.exe'
 else:
-  protoc = find_executable('protoc')
+  #protoc = find_executable('protoc')
+  protoc = os.path.join(os.environ['TOP'],'out/host/linux-x86/bin/aprotoc')
 
 
 def GetVersion():
@@ -86,7 +87,7 @@ def GenProto(source, require=True):
           'or install the binary package.\n')
       sys.exit(-1)
 
-    protoc_command = [protoc, '-I../src', '-I.', '--python_out=.', source]
+    protoc_command = [protoc, '-I../src', '-I.', '--python_out='+os.path.join(os.environ["TOP"], 'out/build')+'/.', source]
     if subprocess.call(protoc_command) != 0:
       sys.exit(-1)
 
