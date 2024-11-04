@@ -38,7 +38,8 @@ elif os.path.exists('../vsprojects/Debug/protoc.exe'):
 elif os.path.exists('../vsprojects/Release/protoc.exe'):
   protoc = '../vsprojects/Release/protoc.exe'
 else:
-  protoc = find_executable('protoc')
+  #protoc = find_executable('protoc')
+  protoc = os.path.join(os.environ['TOP'],'out/host/linux-x86/bin/aprotoc')
 
 
 def GetVersion():
