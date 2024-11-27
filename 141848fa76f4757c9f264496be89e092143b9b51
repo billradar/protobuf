@@ -88,6 +88,23 @@
       "parentUuid": "39449771_558f4f00",
       "revId": "141848fa76f4757c9f264496be89e092143b9b51",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca5ae040_3c516f1b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3096390
+      },
+      "writtenOn": "2024-11-27T06:53:12Z",
+      "side": 1,
+      "message": "This change was decided not needed by V1 of SDV after discussions, please feel free to abandon",
+      "revId": "141848fa76f4757c9f264496be89e092143b9b51",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
