@@ -7,7 +7,6 @@
 
 #import "GPBTestUtilities.h"
 #import "GPBUnknownFieldSet.h"
-
 #import "GPBUnknownFieldSet_PackagePrivate.h"
 #import "GPBUnknownField_PackagePrivate.h"
 #import "objectivec/Tests/Unittest.pbobjc.h"
@@ -515,7 +514,7 @@ static NSData* DataForGroupsOfDepth(NSUInteger depth) {
                                   0x34)
               error:NULL]);  // truncated fixed64
 
-  // Mising end group
+  // Missing end group
   XCTAssertNil([TestEmptyMessage parseFromData:DataFromBytes(35) error:NULL]);
   XCTAssertNil([TestEmptyMessage parseFromData:DataFromBytes(35, 8, 1) error:NULL]);
   XCTAssertNil([TestEmptyMessage parseFromData:DataFromBytes(35, 43) error:NULL]);

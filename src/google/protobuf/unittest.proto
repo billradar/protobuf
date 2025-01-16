@@ -147,7 +147,9 @@ message TestAllTypes {
     ctype = CORD
   ];
 
-  repeated NestedMessage repeated_lazy_message = 57 ;
+  repeated NestedMessage repeated_lazy_message = 57 [
+    lazy = true
+  ];
 
   // Singular with defaults
   int32 default_int32 = 61 [
@@ -2554,4 +2556,42 @@ message TestMessageWithManyRepeatedPtrFields {
   repeated string repeated_string_30 = 30;
   repeated string repeated_string_31 = 31;
   repeated string repeated_string_32 = 32;
+}
+
+message MessageCreatorZeroInit {
+  int32 i = 1;
+  double d = 2;
+  MessageCreatorZeroInit m = 3;
+
+  oneof one {
+    string os = 10;
+    string oc = 11 [
+      ctype = CORD
+    ];
+
+    fixed64 of = 12;
+    MessageCreatorZeroInit ol = 13 [
+      lazy = true
+    ];
+  }
+}
+
+message MessageCreatorMemcpy {
+  string s = 1;
+  repeated int32 i = 2 [
+    features.repeated_field_encoding = PACKED
+  ];
+
+  MessageCreatorMemcpy m = 3 [
+    lazy = true
+  ];
+
+  map<int32, int32> m2 = 4;
+}
+
+message MessageCreatorFunc {
+  // This one is ArenaDtorNeeds::kRequired so we must run the constructor.
+  string c = 3 [
+    ctype = CORD
+  ];
 }
