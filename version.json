@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
     "26.x": {
         "protoc_version": "26.2-dev",
         "lts": false,
@@ -12,6 +13,34 @@
             "php": "4.26.2-dev",
             "python": "5.26.2-dev",
             "ruby": "4.26.2-dev"
+||||||| BASE
+  "main": {
+    "protoc_version": "26-dev",
+    "lts": false,
+    "date": "2023-11-01",
+    "languages": {
+      "cpp": "5.26-dev",
+      "csharp": "3.26-dev",
+      "java": "4.26-dev",
+      "javascript": "3.26-dev",
+      "objectivec": "3.26-dev",
+      "php": "4.26-dev",
+      "python": "5.26-dev",
+=======
+    "28.x": {
+        "protoc_version": "28.4-dev",
+        "lts": false,
+        "date": "2024-10-22",
+        "languages": {
+            "cpp": "5.28.4-dev",
+            "csharp": "3.28.4-dev",
+            "java": "4.28.4-dev",
+            "javascript": "3.28.4-dev",
+            "objectivec": "3.28.4-dev",
+            "php": "4.28.4-dev",
+            "python": "5.28.4-dev",
+            "ruby": "4.28.4-dev"
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)
         }
     }
 }

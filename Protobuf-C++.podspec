@@ -1,6 +1,12 @@
 Pod::Spec.new do |s|
   s.name     = 'Protobuf-C++'
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
   s.version  = '5.26.2'
+||||||| BASE
+  s.version  = '4.25.0'
+=======
+  s.version  = '5.28.4'
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)
   s.summary  = 'Protocol Buffers v3 runtime library for C++.'
   s.homepage = 'https://github.com/google/protobuf'
   s.license  = 'BSD-3-Clause'
@@ -36,6 +42,7 @@ Pod::Spec.new do |s|
   s.osx.deployment_target = '10.13'
   s.tvos.deployment_target = '12.0'
   s.watchos.deployment_target = '6.0'
+  s.visionos.deployment_target = '1.0'
 
   s.pod_target_xcconfig = {
     # Do not let src/google/protobuf/stubs/time.h override system API

@@ -1,6 +1,20 @@
 """ Contains version numbers to be used in other bzl files """
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
 PROTOC_VERSION = "26.2"
 PROTOBUF_JAVA_VERSION = "4.26.2"
 PROTOBUF_PYTHON_VERSION = "5.26.2"
 PROTOBUF_PHP_VERSION = "4.26.2"
 PROTOBUF_RUBY_VERSION = "4.26.2"
+||||||| BASE
+PROTOC_VERSION = "25.0"
+PROTOBUF_JAVA_VERSION = "3.25.0"
+PROTOBUF_PYTHON_VERSION = "4.25.0"
+PROTOBUF_PHP_VERSION = "3.25.0"
+PROTOBUF_RUBY_VERSION = "3.25.0"
+=======
+PROTOC_VERSION = "28.4"
+PROTOBUF_JAVA_VERSION = "4.28.4"
+PROTOBUF_PYTHON_VERSION = "5.28.4"
+PROTOBUF_PHP_VERSION = "4.28.4"
+PROTOBUF_RUBY_VERSION = "4.28.4"
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)

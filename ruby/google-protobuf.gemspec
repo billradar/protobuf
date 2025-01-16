@@ -1,6 +1,12 @@
 Gem::Specification.new do |s|
   s.name        = "google-protobuf"
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
   s.version     = "4.26.2"
+||||||| BASE
+  s.version     = "3.25.0"
+=======
+  s.version     = "4.28.4"
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)
   git_tag       = "v#{s.version.to_s.sub('.rc.', '-rc')}" # Converts X.Y.Z.rc.N to vX.Y.Z-rcN, used for the git tag
   s.licenses    = ["BSD-3-Clause"]
   s.summary     = "Protocol Buffers"
@@ -31,7 +37,9 @@ Gem::Specification.new do |s|
     ]
     s.add_development_dependency "rake-compiler-dock", "= 1.2.1"
   end
-  s.required_ruby_version = '>= 2.7'
+  s.required_ruby_version = '>= 3.0'
+  # bigdecimal must be used as a non-built in gem as of ruby-3.4
+  s.add_dependency "bigdecimal"
   # TODO: evaluate removing Rakefile and moving logic to extconf.rb, so that we
   # can remove this runtime dependency on rake. See the discussion here for
   # more details:

@@ -32,7 +32,13 @@ ZEND_BEGIN_ARG_INFO_EX(arginfo_setter, 0, 0, 1)
 ZEND_ARG_INFO(0, value)
 ZEND_END_ARG_INFO()
 
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
 #define PHP_PROTOBUF_VERSION "4.26.2"
+||||||| BASE
+#define PHP_PROTOBUF_VERSION "3.25.0"
+=======
+#define PHP_PROTOBUF_VERSION "4.28.4"
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)
 
 // ptr -> PHP object cache. This is a weak map that caches lazily-created
 // wrapper objects around upb types:
