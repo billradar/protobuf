@@ -53,9 +53,19 @@
 //
 // Please avoid changing them manually, as they should be updated automatically
 // by Protobuf release process.
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
 #define PROTOBUF_CPP_VERSION_STRING "5.28.4-dev"
 #define PROTOBUF_JAVA_VERSION_STRING "4.28.4-dev"
 #define PROTOBUF_PYTHON_VERSION_STRING "5.28.4-dev"
+||||||| BASE
+#define PROTOBUF_CPP_VERSION_STRING "5.28.0-dev"
+#define PROTOBUF_JAVA_VERSION_STRING "4.28.0-dev"
+#define PROTOBUF_PYTHON_VERSION_STRING "5.28.0-dev"
+=======
+#define PROTOBUF_CPP_VERSION_STRING "5.29.4-dev"
+#define PROTOBUF_JAVA_VERSION_STRING "4.29.4-dev"
+#define PROTOBUF_PYTHON_VERSION_STRING "5.29.4-dev"
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
 
 
 namespace google {

@@ -5,11 +5,14 @@
 // license that can be found in the LICENSE file or at
 // https://developers.google.com/open-source/licenses/bsd
 
+#import "GPBDescriptor.h"
 #import "GPBDescriptor_PackagePrivate.h"
 
 #import <objc/runtime.h>
 
+#import "GPBMessage.h"
 #import "GPBMessage_PackagePrivate.h"
+#import "GPBUtilities.h"
 #import "GPBUtilities_PackagePrivate.h"
 #import "GPBWireFormat.h"
 
@@ -1152,7 +1155,12 @@ uint32_t GPBFieldAlternateTag(GPBFieldDescriptor *self) {
              @"Internal error: If a MessageSet extension is set, the data type must be a message.");
     NSAssert((desc->options & GPBExtensionRepeated) == 0,
              @"Internal Error: MessageSet extension can't be repeated.");
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
     // NOTE: Could also check that the exteneded class is a MessageSet, but that would force the
+||||||| BASE
+=======
+    // NOTE: Could also check that the extended class is a MessageSet, but that would force the
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
     // ObjC runtime to start up that class and that isn't desirable here.
   }
 #endif

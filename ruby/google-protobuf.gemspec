@@ -1,6 +1,12 @@
 Gem::Specification.new do |s|
   s.name        = "google-protobuf"
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
   s.version     = "4.28.4"
+||||||| BASE
+  s.version     = "4.28.0"
+=======
+  s.version     = "4.29.4"
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
   git_tag       = "v#{s.version.to_s.sub('.rc.', '-rc')}" # Converts X.Y.Z.rc.N to vX.Y.Z-rcN, used for the git tag
   s.licenses    = ["BSD-3-Clause"]
   s.summary     = "Protocol Buffers"

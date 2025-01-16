@@ -5,7 +5,13 @@
 # dependent projects use the :git notation to refer to the library.
 Pod::Spec.new do |s|
   s.name     = 'Protobuf'
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
   s.version  = '3.28.4'
+||||||| BASE
+  s.version  = '3.28.0'
+=======
+  s.version  = '3.29.4'
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
   s.summary  = 'Protocol Buffers v.3 runtime library for Objective-C.'
   s.homepage = 'https://github.com/protocolbuffers/protobuf'
   s.license  = 'BSD-3-Clause'
@@ -45,7 +51,7 @@ Pod::Spec.new do |s|
   s.pod_target_xcconfig = { 'GCC_PREPROCESSOR_DEFINITIONS' => '$(inherited) GPB_USE_PROTOBUF_FRAMEWORK_IMPORTS=1' }
 
   s.ios.deployment_target = '10.0'
-  s.osx.deployment_target = '10.12'
+  s.osx.deployment_target = '10.13'
   s.tvos.deployment_target = '12.0'
   s.watchos.deployment_target = '6.0'
   s.visionos.deployment_target = '1.0'

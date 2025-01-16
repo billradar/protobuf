@@ -17,6 +17,7 @@
 // Must be last.
 #include "upb/port/def.inc"
 
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
 // The latest win32 SDKs have an invalid definition of NAN.
 // https://developercommunity.visualstudio.com/t/NAN-is-no-longer-compile-time-constant-i/10688907
 //
@@ -46,6 +47,15 @@
 const float kUpb_FltInfinity = UPB_INFINITY;
 const double kUpb_Infinity = UPB_INFINITY;
 const double kUpb_NaN = UPB_NAN;
+||||||| BASE
+const float kUpb_FltInfinity = INFINITY;
+const double kUpb_Infinity = INFINITY;
+const double kUpb_NaN = NAN;
+=======
+const float kUpb_FltInfinity = (float)(1.0 / 0.0);
+const double kUpb_Infinity = 1.0 / 0.0;
+const double kUpb_NaN = 0.0 / 0.0;
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
 
 bool UPB_PRIVATE(_upb_Message_Realloc)(struct upb_Message* msg, size_t need,
                                        upb_Arena* a) {

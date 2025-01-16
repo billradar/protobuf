@@ -1,6 +1,6 @@
 matrix:
   platform: ["debian10", "macos", "ubuntu2004", "windows"]
-  bazel: [6.x, 7.x]
+  bazel: [7.x]
 
 tasks:
   verify_targets:
@@ -14,6 +14,12 @@ tasks:
     - '@protobuf//:protobuf'
     - '@protobuf//:protobuf_lite'
     - '@protobuf//:protobuf_python'
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
+||||||| BASE
+    - '@protobuf//:protobuf_rust'
+=======
+    - '@protobuf//:protobuf_java'
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
     - '@protobuf//:protoc'
     - '@protobuf//:test_messages_proto2_cc_proto'
     - '@protobuf//:test_messages_proto3_cc_proto'
@@ -22,7 +28,7 @@ bcr_test_module:
   module_path: "examples"
   matrix:
     platform: ["debian10", "macos", "ubuntu2004", "windows"]
-    bazel: [6.x, 7.x]
+    bazel: [7.x]
   tasks:
     run_test_module:
       name: "Run test module"

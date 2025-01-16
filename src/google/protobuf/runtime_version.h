@@ -18,7 +18,13 @@
 #endif  // PROTOBUF_OSS_VERSION_SUFFIX
 
 // The OSS versions are not stripped to avoid merging conflicts.
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
 #define PROTOBUF_OSS_VERSION 5028004
+||||||| BASE
+#define PROTOBUF_OSS_VERSION 5028000
+=======
+#define PROTOBUF_OSS_VERSION 5029004
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
 #define PROTOBUF_OSS_VERSION_SUFFIX "-dev"
 
 #define PROTOBUF_VERSION PROTOBUF_OSS_VERSION

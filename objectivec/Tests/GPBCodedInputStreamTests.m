@@ -14,6 +14,11 @@
 #import "GPBUnknownField.h"
 #import "GPBUnknownFieldSet_PackagePrivate.h"
 #import "GPBUnknownFields.h"
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
+||||||| BASE
+=======
+#import "GPBUtilities.h"
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
 #import "GPBUtilities_PackagePrivate.h"
 #import "GPBWireFormat.h"
 #import "objectivec/Tests/Unittest.pbobjc.h"
@@ -559,7 +564,12 @@ static NSData* DataForGroupsOfDepth(NSUInteger depth) {
   [self assertReadByteToEndGroupFails:bytes(35, 25, 0xf0, 0xde, 0xbc, 0x9a, 0x78, 0x56,
                                             0x34)];  // truncated fixed64
 
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
   // Mising end group
+||||||| BASE
+=======
+  // Missing end group
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
   [self assertReadByteToEndGroupFails:bytes(35)];
   [self assertReadByteToEndGroupFails:bytes(35, 8, 1)];
   [self assertReadByteToEndGroupFails:bytes(35, 43)];

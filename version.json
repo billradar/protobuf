@@ -1,9 +1,24 @@
 {
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
     "28.x": {
         "protoc_version": "28.4-dev",
+||||||| BASE
+    "main": {
+        "protoc_version": "28-dev",
+=======
+    "29.x": {
+        "protoc_version": "29.4-dev",
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
         "lts": false,
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
         "date": "2024-10-22",
+||||||| BASE
+        "date": "2024-04-17",
+=======
+        "date": "2025-01-08",
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
         "languages": {
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
             "cpp": "5.28.4-dev",
             "csharp": "3.28.4-dev",
             "java": "4.28.4-dev",
@@ -12,6 +27,25 @@
             "php": "4.28.4-dev",
             "python": "5.28.4-dev",
             "ruby": "4.28.4-dev"
+||||||| BASE
+            "cpp": "5.28-dev",
+            "csharp": "3.28-dev",
+            "java": "4.28-dev",
+            "javascript": "3.28-dev",
+            "objectivec": "3.28-dev",
+            "php": "4.28-dev",
+            "python": "5.28-dev",
+            "ruby": "4.28-dev"
+=======
+            "cpp": "5.29.4-dev",
+            "csharp": "3.29.4-dev",
+            "java": "4.29.4-dev",
+            "javascript": "3.29.4-dev",
+            "objectivec": "3.29.4-dev",
+            "php": "4.29.4-dev",
+            "python": "5.29.4-dev",
+            "ruby": "4.29.4-dev"
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
         }
     }
 }

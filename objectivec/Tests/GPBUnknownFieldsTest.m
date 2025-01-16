@@ -1158,7 +1158,12 @@ static NSData* DataForGroupsOfDepth(NSUInteger depth) {
                                   0x34)
               error:NULL]);  // truncated fixed64
 
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
   // Mising end group
+||||||| BASE
+=======
+  // Missing end group
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
   XCTAssertNil([TestEmptyMessage parseFromData:DataFromBytes(35) error:NULL]);
   XCTAssertNil([TestEmptyMessage parseFromData:DataFromBytes(35, 8, 1) error:NULL]);
   XCTAssertNil([TestEmptyMessage parseFromData:DataFromBytes(35, 43) error:NULL]);

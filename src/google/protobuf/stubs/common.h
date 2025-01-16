@@ -45,7 +45,13 @@ namespace internal {
 
 // The current version, represented as a single integer to make comparison
 // easier:  major * 10^6 + minor * 10^3 + micro
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
 #define GOOGLE_PROTOBUF_VERSION 5028004
+||||||| BASE
+#define GOOGLE_PROTOBUF_VERSION 5028000
+=======
+#define GOOGLE_PROTOBUF_VERSION 5029004
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
 
 // A suffix string for alpha, beta or rc releases. Empty for stable releases.
 #define GOOGLE_PROTOBUF_VERSION_SUFFIX "-dev"

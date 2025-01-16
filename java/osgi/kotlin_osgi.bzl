@@ -1,7 +1,12 @@
 """ Custom rule to generate OSGi Manifest for Kotlin """
 
 load("@rules_java//java:defs.bzl", "JavaInfo")
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
 load("@io_bazel_rules_kotlin//kotlin:jvm.bzl", "kt_jvm_library")
+||||||| BASE
+=======
+load("@rules_kotlin//kotlin:jvm.bzl", "kt_jvm_library")
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
 
 def osgi_kt_jvm_library(
         name,

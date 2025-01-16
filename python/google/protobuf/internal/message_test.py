@@ -1422,6 +1422,16 @@ class Proto2Test(unittest.TestCase):
       m.repeated_nested_enum[0] = 2
       with self.assertRaises(ValueError):
         m.repeated_nested_enum[0] = 123456
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
+||||||| BASE
+=======
+    else:
+      m.optional_nested_enum = 1234567
+      m.repeated_nested_enum.append(1234567)
+      m.repeated_nested_enum.append(2)
+      m.repeated_nested_enum[0] = 2
+      m.repeated_nested_enum[0] = 123456
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
 
     # Unknown enum value can be parsed but is ignored.
     m2 = unittest_proto3_arena_pb2.TestAllTypes()

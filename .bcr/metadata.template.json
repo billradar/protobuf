@@ -22,9 +22,16 @@
       "name": "Jerry Berg"
     },
     {
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
       "email": "acozette@google.com",
       "github": "acozette",
       "name": "Adam Cozette",
+||||||| BASE
+=======
+      "email": "acozzette@google.com",
+      "github": "acozzette",
+      "name": "Adam Cozzette",
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
       "do_not_notify": true
     },
     {

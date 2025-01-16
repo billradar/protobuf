@@ -17,6 +17,19 @@ BUNDLE_LICENSE = "https://opensource.org/licenses/BSD-3-Clause"
 def protobuf_java_export(**kwargs):
     java_export(
         javacopts = JAVA_RELEASE_OPTS,
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
+||||||| BASE
+=======
+        # https://github.com/bazelbuild/rules_jvm_external/issues/1245
+        javadocopts = [
+            "-notimestamp",
+            "-use",
+            "-quiet",
+            "-Xdoclint:-missing",
+            "-encoding",
+            "UTF8",
+        ],
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
         **kwargs
     )
 

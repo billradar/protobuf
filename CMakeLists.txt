@@ -86,7 +86,13 @@ if (protobuf_BUILD_SHARED_LIBS)
 endif ()
 
 # Version metadata
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
 set(protobuf_VERSION_STRING "5.28.4")
+||||||| BASE
+set(protobuf_VERSION_STRING "5.28.0")
+=======
+set(protobuf_VERSION_STRING "5.29.4")
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
 set(protobuf_DESCRIPTION "Protocol Buffers")
 set(protobuf_CONTACT "protobuf@googlegroups.com")
 

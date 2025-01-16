@@ -1,6 +1,12 @@
 Pod::Spec.new do |s|
   s.name     = 'Protobuf-C++'
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
   s.version  = '5.28.4'
+||||||| BASE
+  s.version  = '5.28.0'
+=======
+  s.version  = '5.29.4'
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
   s.summary  = 'Protocol Buffers v3 runtime library for C++.'
   s.homepage = 'https://github.com/google/protobuf'
   s.license  = 'BSD-3-Clause'

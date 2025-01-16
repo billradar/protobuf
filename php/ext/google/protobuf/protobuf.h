@@ -32,7 +32,13 @@ ZEND_BEGIN_ARG_INFO_EX(arginfo_setter, 0, 0, 1)
 ZEND_ARG_INFO(0, value)
 ZEND_END_ARG_INFO()
 
+<<<<<<< HEAD   (bd09ac Merge remote-tracking branch 'aosp/upstream-28.x')
 #define PHP_PROTOBUF_VERSION "4.28.4"
+||||||| BASE
+#define PHP_PROTOBUF_VERSION "4.28.0"
+=======
+#define PHP_PROTOBUF_VERSION "4.29.4"
+>>>>>>> BRANCH (7bf3f7 Merge pull request #19927 from protocolbuffers/29.x-20250108)
 
 // ptr -> PHP object cache. This is a weak map that caches lazily-created
 // wrapper objects around upb types:
