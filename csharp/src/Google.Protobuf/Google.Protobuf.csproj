@@ -5,7 +5,13 @@
     <Description>C# runtime library for Protocol Buffers - Google's data interchange format.</Description>
     <Copyright>Copyright 2015, Google Inc.</Copyright>
     <AssemblyTitle>Google Protocol Buffers</AssemblyTitle>
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
     <VersionPrefix>3.26.2</VersionPrefix>
+||||||| BASE
+    <VersionPrefix>3.25.0</VersionPrefix>
+=======
+    <VersionPrefix>3.28.4</VersionPrefix>
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)
     <LangVersion>10.0</LangVersion>
     <Authors>Google Inc.</Authors>
     <TargetFrameworks>netstandard1.1;netstandard2.0;net45;net50</TargetFrameworks>
@@ -43,6 +49,7 @@
   </ItemGroup>
 
   <ItemGroup Condition=" '$(TargetFramework)' == 'net45' OR '$(TargetFramework)' == 'netstandard1.1' ">
+    <!-- TODO -->
     <PackageReference Include="System.Memory" Version="4.5.3"/>
   </ItemGroup>
 

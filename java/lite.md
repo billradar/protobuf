@@ -29,9 +29,19 @@ protobuf Java Lite runtime. If you are using Maven, include the following:
 <dependency>
   <groupId>com.google.protobuf</groupId>
   <artifactId>protobuf-javalite</artifactId>
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
   <version>4.26.0</version>
+||||||| BASE
+  <version>3.25.0</version>
+=======
+  <version><!--version--></version>
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)
 </dependency>
 ```
+
+And **replace `<!--version-->` with a version from the
+[Maven Protocol Buffers \[Lite\] Repository](https://mvnrepository.com/artifact/com.google.protobuf/protobuf-javalite).**
+For example, `3.25.3`.
 
 ## R8 rule to make production app builds work
 

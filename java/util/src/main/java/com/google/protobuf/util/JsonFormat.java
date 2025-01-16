@@ -179,6 +179,70 @@ public class JsonFormat {
     }
 
     /**
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
+     * Creates a new {@link Printer} that will also print default-valued fields if their
+     * FieldDescriptors are found in the supplied set. Empty repeated fields and map fields will be
+     * printed as well, if they match. The new Printer clones all other configurations from the
+     * current {@link Printer}. Call includingDefaultValueFields() with no args to unconditionally
+     * output all fields.
+     *
+     * <p>Note that non-repeated message fields or fields in a oneof are not honored if provided
+     * here.
+||||||| BASE
+     * Creates a new {@link Printer} that will also print fields set to their
+     * defaults. Empty repeated fields and map fields will be printed as well.
+     * The new Printer clones all other configurations from the current
+     * {@link Printer}.
+=======
+     * Creates a new {@link Printer} that will always print fields unless they are a message type or
+     * in a oneof.
+     *
+     * <p>Note that this does print Proto2 Optional but does not print Proto3 Optional fields, as
+     * the latter is represented using a synthetic oneof.
+     *
+     * <p>The new Printer clones all other configurations from the current {@link Printer}.
+     *
+     * @deprecated This method is deprecated, and slated for removal in the next Java breaking
+     *     change (5.x). Prefer {@link #alwaysPrintFieldsWithNoPresence}
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)
+     */
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
+    public Printer includingDefaultValueFields(Set<FieldDescriptor> fieldsToAlwaysOutput) {
+      Preconditions.checkArgument(
+          null != fieldsToAlwaysOutput && !fieldsToAlwaysOutput.isEmpty(),
+          "Non-empty Set must be supplied for includingDefaultValueFields.");
+||||||| BASE
+=======
+    @Deprecated
+    public Printer includingDefaultValueFields() {
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)
+      if (shouldPrintDefaults != ShouldPrintDefaults.ONLY_IF_PRESENT) {
+        throw new IllegalStateException(
+            "JsonFormat includingDefaultValueFields has already been set.");
+      }
+      return new Printer(
+          registry,
+          oldRegistry,
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
+          ShouldPrintDefaults.ALWAYS_PRINT_SPECIFIED_FIELDS,
+          ImmutableSet.copyOf(fieldsToAlwaysOutput),
+||||||| BASE
+          true,
+          Collections.<FieldDescriptor>emptySet(),
+=======
+          ShouldPrintDefaults.ALWAYS_PRINT_EXCEPT_MESSAGES_AND_ONEOFS,
+          ImmutableSet.of(),
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)
+          preservingProtoFieldNames,
+          omittingInsignificantWhitespace,
+          printingEnumsAsInts,
+          sortingMapKeys);
+    }
+
+    /**
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
+||||||| BASE
+=======
      * Creates a new {@link Printer} that will also print default-valued fields if their
      * FieldDescriptors are found in the supplied set. Empty repeated fields and map fields will be
      * printed as well, if they match. The new Printer clones all other configurations from the
@@ -208,6 +272,7 @@ public class JsonFormat {
     }
 
     /**
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)
      * Creates a new {@link Printer} that will print any field that does not support presence even
      * if it would not otherwise be printed (empty repeated fields, empty map fields, and implicit
      * presence scalars set to their default value). The new Printer clones all other configurations

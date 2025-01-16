@@ -4,7 +4,13 @@
 
   <groupId>com.google.protobuf</groupId>
   <artifactId>protobuf-bom</artifactId>
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
   <version>4.26.2</version>
+||||||| BASE
+  <version>3.25.0</version>
+=======
+  <version>4.28.4</version>
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)
   <packaging>pom</packaging>
 
   <name>Protocol Buffers [BOM]</name>

@@ -45,7 +45,13 @@ namespace internal {
 
 // The current version, represented as a single integer to make comparison
 // easier:  major * 10^6 + minor * 10^3 + micro
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
 #define GOOGLE_PROTOBUF_VERSION 5026002
+||||||| BASE
+#define GOOGLE_PROTOBUF_VERSION 4026000
+=======
+#define GOOGLE_PROTOBUF_VERSION 5028004
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)
 
 // A suffix string for alpha, beta or rc releases. Empty for stable releases.
 #define GOOGLE_PROTOBUF_VERSION_SUFFIX "-dev"

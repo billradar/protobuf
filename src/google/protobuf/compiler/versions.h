@@ -53,9 +53,19 @@
 //
 // Please avoid changing them manually, as they should be updated automatically
 // by Protobuf release process.
+<<<<<<< HEAD   (57f716 Merge "fix: Only install protobuf DLLs" into emu-master-dev)
 #define PROTOBUF_CPP_VERSION_STRING "5.26.2-dev"
 #define PROTOBUF_JAVA_VERSION_STRING "4.26.2-dev"
 #define PROTOBUF_PYTHON_VERSION_STRING "5.26.2-dev"
+||||||| BASE
+#define PROTOBUF_CPP_VERSION_STRING "4.26.0-dev"
+#define PROTOBUF_JAVA_VERSION_STRING "3.26.0-dev"
+#define PROTOBUF_PYTHON_VERSION_STRING "4.26.0-dev"
+=======
+#define PROTOBUF_CPP_VERSION_STRING "5.28.4-dev"
+#define PROTOBUF_JAVA_VERSION_STRING "4.28.4-dev"
+#define PROTOBUF_PYTHON_VERSION_STRING "5.28.4-dev"
+>>>>>>> BRANCH (3a748a Remove CMake downgrade workaround from Windows CI tests (#19)
 
 
 namespace google {
@@ -67,9 +77,9 @@ PROTOC_EXPORT Version ParseProtobufVersion(absl::string_view version);
 }  // namespace internal
 
 // Gets the version message according to the version strings defined above.
-const Version& GetProtobufCPPVersion();
-const Version& GetProtobufJavaVersion();
-const Version& GetProtobufPythonVersion();
+const Version& GetProtobufCPPVersion(bool oss_runtime);
+const Version& GetProtobufJavaVersion(bool oss_runtime);
+const Version& GetProtobufPythonVersion(bool oss_runtime);
 }  // namespace compiler
 }  // namespace protobuf
 }  // namespace google
