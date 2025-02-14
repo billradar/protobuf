@@ -29,12 +29,28 @@ jobs:
       matrix:
         config:
           - { name: Optimized, flags: --config=opt }
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
           - { name: Debug, flags: --config=dbg, continuous-only: true }
           - { name: ASAN, flags: --config=asan, runner: ubuntu-22-4core }
           - { name: MSAN, flags: --config=docker-msan, runner: ubuntu-22-4core, continuous-only: true }
           - { name: TSAN, flags: --config=tsan, runner: ubuntu-22-4core, continuous-only: true }
           - { name: UBSAN, flags: --config=ubsan, runner: ubuntu-22-4core, continuous-only: true,}
           - { name: No-RTTI, flags: --cxxopt=-fno-rtti, continuous-only: true }
+||||||| BASE
+          - { name: Debug, flags: --config=dbg }
+          - { name: ASAN, flags: --config=asan, runner: ubuntu-22-large }
+          - { name: MSAN, flags: --config=docker-msan, runner: ubuntu-22-large }
+          - { name: TSAN, flags: --config=tsan }
+          - { name: UBSAN, flags: --config=ubsan }
+          - { name: No-RTTI, flags: --cxxopt=-fno-rtti }
+=======
+          - { name: Debug, flags: --config=dbg }
+          - { name: ASAN, flags: --config=asan, runner: ubuntu-20-large }
+          - { name: MSAN, flags: --config=docker-msan, runner: ubuntu-20-large }
+          - { name: TSAN, flags: --config=tsan, runner: ubuntu-20-large }
+          - { name: UBSAN, flags: --config=ubsan }
+          - { name: No-RTTI, flags: --cxxopt=-fno-rtti }
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
         include:
           # Set defaults
           - image: us-docker.pkg.dev/protobuf-build/containers/test/linux/sanitize:6.4.0-27cf7b86212020d7e552bc13b1e084abb971da75

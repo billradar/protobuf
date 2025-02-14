@@ -1,6 +1,12 @@
 Pod::Spec.new do |s|
   s.name     = 'Protobuf-C++'
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
   s.version  = '5.29.3'
+||||||| BASE
+  s.version  = '4.25.0'
+=======
+  s.version  = '5.26.2'
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
   s.summary  = 'Protocol Buffers v3 runtime library for C++.'
   s.homepage = 'https://github.com/google/protobuf'
   s.license  = 'BSD-3-Clause'

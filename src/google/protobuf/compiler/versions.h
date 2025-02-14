@@ -53,9 +53,19 @@
 //
 // Please avoid changing them manually, as they should be updated automatically
 // by Protobuf release process.
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
 #define PROTOBUF_CPP_VERSION_STRING "5.29.3-dev"
 #define PROTOBUF_JAVA_VERSION_STRING "4.29.3-dev"
 #define PROTOBUF_PYTHON_VERSION_STRING "5.29.3-dev"
+||||||| BASE
+#define PROTOBUF_CPP_VERSION_STRING "4.26.0-dev"
+#define PROTOBUF_JAVA_VERSION_STRING "3.26.0-dev"
+#define PROTOBUF_PYTHON_VERSION_STRING "4.26.0-dev"
+=======
+#define PROTOBUF_CPP_VERSION_STRING "5.26.2-dev"
+#define PROTOBUF_JAVA_VERSION_STRING "4.26.2-dev"
+#define PROTOBUF_PYTHON_VERSION_STRING "5.26.2-dev"
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
 
 
 namespace google {

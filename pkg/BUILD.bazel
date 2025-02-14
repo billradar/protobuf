@@ -16,7 +16,11 @@ pkg_files(
     name = "wkt_protos_files",
     srcs = [
         "//:well_known_type_protos",
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
         "//go:go_features_proto_srcs",
+||||||| BASE
+=======
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
         "//java/core:java_features_proto_srcs",
         "//src/google/protobuf:cpp_features_proto_srcs",
         "//src/google/protobuf:descriptor_proto_srcs",

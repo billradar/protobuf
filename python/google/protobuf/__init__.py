@@ -7,4 +7,10 @@
 
 # Copyright 2007 Google Inc. All Rights Reserved.
 
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
 __version__ = '5.29.3'
+||||||| BASE
+__version__ = '4.25.0'
+=======
+__version__ = '5.26.2'
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)

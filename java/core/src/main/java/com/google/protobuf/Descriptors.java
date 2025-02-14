@@ -1350,7 +1350,12 @@ public final class Descriptors {
     /** Is this field declared optional? */
     public boolean isOptional() {
       return proto.getLabel() == FieldDescriptorProto.Label.LABEL_OPTIONAL
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
           && getFeatures().getFieldPresence()
+||||||| BASE
+=======
+          && this.features.getFieldPresence()
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
               != DescriptorProtos.FeatureSet.FieldPresence.LEGACY_REQUIRED;
     }
 
@@ -2844,6 +2849,7 @@ public final class Descriptors {
 
     void validateFeatures() throws DescriptorValidationException {}
 
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
     FeatureSet getFeatures() {
       // TODO: Remove lazy resolution of unresolved features for legacy syntax for
       // compatibility with older <4.26.x gencode in the next breaking release.
@@ -2855,6 +2861,9 @@ public final class Descriptors {
       return this.features;
     }
 
+||||||| BASE
+=======
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
     GenericDescriptor parent;
     volatile FeatureSet features;
   }

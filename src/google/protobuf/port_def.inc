@@ -156,9 +156,47 @@ static_assert(PROTOBUF_ABSL_MIN(20230125, 3),
 #ifdef PROTOBUF_FUTURE_STRING_VIEW_RETURN_TYPE
 #error PROTOBUF_FUTURE_STRING_VIEW_RETURN_TYPE was previously defined
 #endif
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
 #if defined(PROTOBUF_TEMPORARY_ENABLE_STRING_VIEW_RETURN_TYPE)
 #define PROTOBUF_FUTURE_STRING_VIEW_RETURN_TYPE 1
+||||||| BASE
+#define PROTOBUF_VERSION 4026000
+
+#ifdef PROTOBUF_VERSION_SUFFIX
+#error PROTOBUF_VERSION_SUFFIX was previously defined
+=======
+#define PROTOBUF_VERSION 5026002
+
+#ifdef PROTOBUF_VERSION_SUFFIX
+#error PROTOBUF_VERSION_SUFFIX was previously defined
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
 #endif
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
+||||||| BASE
+#define PROTOBUF_VERSION_SUFFIX ""
+
+#ifdef PROTOBUF_MINIMUM_EDITION
+#error PROTOBUF_MINIMUM_EDITION was previously defined
+#endif
+#define PROTOBUF_MINIMUM_EDITION EDITION_PROTO2
+
+#ifdef PROTOBUF_MAXIMUM_EDITION
+#error PROTOBUF_MAXIMUM_EDITION was previously defined
+#endif
+#define PROTOBUF_MAXIMUM_EDITION EDITION_2023
+=======
+#define PROTOBUF_VERSION_SUFFIX "-dev"
+
+#ifdef PROTOBUF_MINIMUM_EDITION
+#error PROTOBUF_MINIMUM_EDITION was previously defined
+#endif
+#define PROTOBUF_MINIMUM_EDITION EDITION_PROTO2
+
+#ifdef PROTOBUF_MAXIMUM_EDITION
+#error PROTOBUF_MAXIMUM_EDITION was previously defined
+#endif
+#define PROTOBUF_MAXIMUM_EDITION EDITION_2023
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
 
 #ifdef PROTOBUF_ALWAYS_INLINE
 #error PROTOBUF_ALWAYS_INLINE was previously defined

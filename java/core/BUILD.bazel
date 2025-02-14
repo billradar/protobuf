@@ -189,9 +189,14 @@ proto_library(
     srcs = ["src/main/resources/google/protobuf/java_features.proto"],
     strip_import_prefix = "/java/core/src/main/resources",
     visibility = [
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
         "//:__pkg__",
         "//editions:__pkg__",
         "//java/__subpackages__",
+||||||| BASE
+=======
+        "//java/kotlin:__pkg__",
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
         "//pkg:__pkg__",
     ],
     deps = ["//:descriptor_proto"],

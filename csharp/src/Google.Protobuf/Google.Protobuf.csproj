@@ -5,7 +5,13 @@
     <Description>C# runtime library for Protocol Buffers - Google's data interchange format.</Description>
     <Copyright>Copyright 2015, Google Inc.</Copyright>
     <AssemblyTitle>Google Protocol Buffers</AssemblyTitle>
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
     <VersionPrefix>3.29.3</VersionPrefix>
+||||||| BASE
+    <VersionPrefix>3.25.0</VersionPrefix>
+=======
+    <VersionPrefix>3.26.2</VersionPrefix>
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
     <LangVersion>10.0</LangVersion>
     <Authors>Google Inc.</Authors>
     <TargetFrameworks>netstandard1.1;netstandard2.0;net45;net50</TargetFrameworks>

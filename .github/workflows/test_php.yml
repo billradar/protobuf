@@ -180,10 +180,18 @@ jobs:
     strategy:
       fail-fast: false   # Don't cancel all jobs if one fails.
       matrix:
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
         include:
           - version: '8.2'
             continuous-only: true
           - version: '8.3'
+||||||| BASE
+        version: ['8.2', '8.3']
+=======
+        # TODO: Add back 8.2 once
+        # https://github.com/shivammathur/setup-php/issues/823 is fixed.
+        version: ['8.3']
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
 
     name: ${{ matrix.continuous-only && inputs.continuous-prefix || '' }} MacOS PHP ${{ matrix.version }}
     # noop

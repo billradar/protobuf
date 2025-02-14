@@ -1,6 +1,12 @@
 Gem::Specification.new do |s|
   s.name        = "google-protobuf"
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
   s.version     = "4.29.3"
+||||||| BASE
+  s.version     = "3.25.0"
+=======
+  s.version     = "4.26.2"
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
   git_tag       = "v#{s.version.to_s.sub('.rc.', '-rc')}" # Converts X.Y.Z.rc.N to vX.Y.Z-rcN, used for the git tag
   s.licenses    = ["BSD-3-Clause"]
   s.summary     = "Protocol Buffers"

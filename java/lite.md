@@ -29,7 +29,13 @@ protobuf Java Lite runtime. If you are using Maven, include the following:
 <dependency>
   <groupId>com.google.protobuf</groupId>
   <artifactId>protobuf-javalite</artifactId>
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
   <version><!--version--></version>
+||||||| BASE
+  <version>3.25.0</version>
+=======
+  <version>4.26.0</version>
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
 </dependency>
 ```
 

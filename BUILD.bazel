@@ -266,7 +266,13 @@ alias(
 
 alias(
     name = "protobuf_nowkt",
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
     actual = "//src/google/protobuf",
+||||||| BASE
+    actual = "//src/google/protobuf:protobuf_nowkt",
+=======
+    actual = "//src/google/protobuf:protobuf_layering_check_legacy",
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
     deprecation = "Use //:protobuf instead",
     visibility = ["//visibility:public"],
 )
@@ -338,12 +344,16 @@ alias(
     visibility = ["//visibility:public"],
 )
 
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
 alias(
     name = "cpp_features_proto",
     actual = "//src/google/protobuf:cpp_features_proto",  # proto_library
     visibility = ["//visibility:public"],
 )
 
+||||||| BASE
+=======
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
 ################################################################################
 # Java support
 ################################################################################

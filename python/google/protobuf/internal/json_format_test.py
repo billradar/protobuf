@@ -1019,6 +1019,7 @@ class JsonFormatTest(JsonFormatBase):
         '{"optionalNestedEnum": 12345}',
         message,
     )
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
 
   def testParseUnknownEnumStringValue_Scalar_Proto2(self):
     message = json_format_pb2.TestNumbers()
@@ -1093,6 +1094,9 @@ class JsonFormatTest(JsonFormatBase):
 
     self.assertTrue(message.map['key1'] == json_format_proto3_pb2.FOO)
     self.assertFalse('key2' in message.map)
+||||||| BASE
+=======
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
 
   def testBytes(self):
     message = json_format_proto3_pb2.TestMessage()
@@ -1111,7 +1115,12 @@ class JsonFormatTest(JsonFormatBase):
     json_format.Parse(text, message)
     self.assertEqual(message.bytes_value, b'\x01\x02')
 
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
   def testParseBadIdentifier(self):
+||||||| BASE
+=======
+  def testParseBadIdentifer(self):
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
     self.CheckError(
         '{int32Value: 1}',
         (

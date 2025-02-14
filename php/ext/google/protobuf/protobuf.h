@@ -32,7 +32,13 @@ ZEND_BEGIN_ARG_INFO_EX(arginfo_setter, 0, 0, 1)
 ZEND_ARG_INFO(0, value)
 ZEND_END_ARG_INFO()
 
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
 #define PHP_PROTOBUF_VERSION "4.29.3"
+||||||| BASE
+#define PHP_PROTOBUF_VERSION "3.25.0"
+=======
+#define PHP_PROTOBUF_VERSION "4.26.2"
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
 
 // ptr -> PHP object cache. This is a weak map that caches lazily-created
 // wrapper objects around upb types:

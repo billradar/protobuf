@@ -179,6 +179,7 @@ public class JsonFormat {
     }
 
     /**
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
      * Creates a new {@link Printer} that will always print fields unless they are a message type or
      * in a oneof.
      *
@@ -189,9 +190,32 @@ public class JsonFormat {
      *
      * @deprecated This method is deprecated, and slated for removal in the next Java breaking
      *     change (5.x). Prefer {@link #alwaysPrintFieldsWithNoPresence}
+||||||| BASE
+     * Creates a new {@link Printer} that will also print fields set to their
+     * defaults. Empty repeated fields and map fields will be printed as well.
+     * The new Printer clones all other configurations from the current
+     * {@link Printer}.
+=======
+     * Creates a new {@link Printer} that will also print default-valued fields if their
+     * FieldDescriptors are found in the supplied set. Empty repeated fields and map fields will be
+     * printed as well, if they match. The new Printer clones all other configurations from the
+     * current {@link Printer}. Call includingDefaultValueFields() with no args to unconditionally
+     * output all fields.
+     *
+     * <p>Note that non-repeated message fields or fields in a oneof are not honored if provided
+     * here.
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
      */
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
     @Deprecated
     public Printer includingDefaultValueFields() {
+||||||| BASE
+=======
+    public Printer includingDefaultValueFields(Set<FieldDescriptor> fieldsToAlwaysOutput) {
+      Preconditions.checkArgument(
+          null != fieldsToAlwaysOutput && !fieldsToAlwaysOutput.isEmpty(),
+          "Non-empty Set must be supplied for includingDefaultValueFields.");
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
       if (shouldPrintDefaults != ShouldPrintDefaults.ONLY_IF_PRESENT) {
         throw new IllegalStateException(
             "JsonFormat includingDefaultValueFields has already been set.");
@@ -199,8 +223,16 @@ public class JsonFormat {
       return new Printer(
           registry,
           oldRegistry,
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
           ShouldPrintDefaults.ALWAYS_PRINT_EXCEPT_MESSAGES_AND_ONEOFS,
           ImmutableSet.of(),
+||||||| BASE
+          true,
+          Collections.<FieldDescriptor>emptySet(),
+=======
+          ShouldPrintDefaults.ALWAYS_PRINT_SPECIFIED_FIELDS,
+          ImmutableSet.copyOf(fieldsToAlwaysOutput),
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
           preservingProtoFieldNames,
           omittingInsignificantWhitespace,
           printingEnumsAsInts,
@@ -208,6 +240,7 @@ public class JsonFormat {
     }
 
     /**
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
      * Creates a new {@link Printer} that will also print default-valued fields if their
      * FieldDescriptors are found in the supplied set. Empty repeated fields and map fields will be
      * printed as well, if they match. The new Printer clones all other configurations from the
@@ -237,6 +270,9 @@ public class JsonFormat {
     }
 
     /**
+||||||| BASE
+=======
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
      * Creates a new {@link Printer} that will print any field that does not support presence even
      * if it would not otherwise be printed (empty repeated fields, empty map fields, and implicit
      * presence scalars set to their default value). The new Printer clones all other configurations

@@ -596,6 +596,7 @@ PROTOBUF_HEADERS = [
     "generated_message_bases.h",
     "generated_message_reflection.h",
     "generated_message_tctable_gen.h",
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
     "map_entry.h",
     "map_field.h",
     "map_field_inl.h",
@@ -607,6 +608,19 @@ PROTOBUF_HEADERS = [
     "reflection_ops.h",
     "reflection_visit_fields.h",
     "reflection_visit_field_info.h",
+||||||| BASE
+=======
+    "internal_message_util.h",
+    "map_entry.h",
+    "map_field.h",
+    "map_field_inl.h",
+    "message.h",
+    "metadata.h",
+    "reflection.h",
+    "reflection_internal.h",
+    "reflection_mode.h",
+    "reflection_ops.h",
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
     "service.h",
     "text_format.h",
     "unknown_field_set.h",

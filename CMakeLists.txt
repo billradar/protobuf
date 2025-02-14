@@ -84,7 +84,13 @@ if (protobuf_BUILD_SHARED_LIBS)
 endif ()
 
 # Version metadata
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
 set(protobuf_VERSION_STRING "5.29.3")
+||||||| BASE
+set(protobuf_VERSION_STRING "4.25.0")
+=======
+set(protobuf_VERSION_STRING "5.26.2")
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
 set(protobuf_DESCRIPTION "Protocol Buffers")
 set(protobuf_CONTACT "protobuf@googlegroups.com")
 

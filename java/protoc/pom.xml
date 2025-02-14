@@ -8,7 +8,13 @@
   </parent>
   <groupId>com.google.protobuf</groupId>
   <artifactId>protoc</artifactId>
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
   <version>4.29.3</version>
+||||||| BASE
+  <version>3.25.0</version>
+=======
+  <version>4.26.2</version>
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
   <packaging>pom</packaging>
   <name>Protobuf Compiler</name>
   <description>

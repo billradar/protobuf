@@ -456,6 +456,7 @@ def Parse(
     js = json.loads(text, object_pairs_hook=_DuplicateChecker)
   except Exception as e:
     raise ParseError('Failed to load JSON: {0}.'.format(str(e))) from e
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
 
   try:
     return ParseDict(
@@ -467,6 +468,14 @@ def Parse(
     raise ParseError(
         'Failed to parse JSON: {0}: {1}.'.format(type(e).__name__, str(e))
     ) from e
+||||||| BASE
+  return ParseDict(js, message, ignore_unknown_fields, descriptor_pool,
+                   max_recursion_depth)
+=======
+  return ParseDict(
+      js, message, ignore_unknown_fields, descriptor_pool, max_recursion_depth
+  )
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
 
 
 def ParseDict(
@@ -673,8 +682,17 @@ class _Parser(object):
                         path, name, index
                     )
                 )
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
               self._ConvertAndAppendScalar(
                 message, field, item, '{0}.{1}[{2}]'.format(path, name, index))
+||||||| BASE
+=======
+              getattr(message, field.name).append(
+                  _ConvertScalarFieldValue(
+                      item, field, '{0}.{1}[{2}]'.format(path, name, index)
+                  )
+              )
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
         elif field.cpp_type == descriptor.FieldDescriptor.CPPTYPE_MESSAGE:
           if field.is_extension:
             sub_message = message.Extensions[field]
@@ -684,9 +702,33 @@ class _Parser(object):
           self.ConvertMessage(value, sub_message, '{0}.{1}'.format(path, name))
         else:
           if field.is_extension:
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
             self._ConvertAndSetScalarExtension(message, field, value, '{0}.{1}'.format(path, name))
+||||||| BASE
+            message.Extensions[field] = _ConvertScalarFieldValue(
+                value, field, '{0}.{1}'.format(path, name))
+=======
+            message.Extensions[field] = _ConvertScalarFieldValue(
+                value, field, '{0}.{1}'.format(path, name)
+            )
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
           else:
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
             self._ConvertAndSetScalar(message, field, value, '{0}.{1}'.format(path, name))
+||||||| BASE
+            setattr(
+                message, field.name,
+                _ConvertScalarFieldValue(value, field,
+                                         '{0}.{1}'.format(path, name)))
+=======
+            setattr(
+                message,
+                field.name,
+                _ConvertScalarFieldValue(
+                    value, field, '{0}.{1}'.format(path, name)
+                ),
+            )
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
       except ParseError as e:
         if field and field.containing_oneof is None:
           raise ParseError(
@@ -799,7 +841,19 @@ class _Parser(object):
   def _ConvertWrapperMessage(self, value, message, path):
     """Convert a JSON representation into Wrapper message."""
     field = message.DESCRIPTOR.fields_by_name['value']
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
     self._ConvertAndSetScalar(message, field, value, path='{0}.value'.format(path))
+||||||| BASE
+    setattr(
+        message, 'value',
+        _ConvertScalarFieldValue(value, field, path='{0}.value'.format(path)))
+=======
+    setattr(
+        message,
+        'value',
+        _ConvertScalarFieldValue(value, field, path='{0}.value'.format(path)),
+    )
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
 
   def _ConvertMapFieldValue(self, value, message, field, path):
     """Convert map field value for a message map field.
@@ -832,6 +886,7 @@ class _Parser(object):
             '{0}[{1}]'.format(path, key_value),
         )
       else:
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
         self._ConvertAndSetScalarToMapKey(
             message,
             field,
@@ -877,6 +932,14 @@ class _Parser(object):
     except EnumStringValueParseError:
       if not self.ignore_unknown_fields:
         raise
+||||||| BASE
+        getattr(message, field.name)[key_value] = _ConvertScalarFieldValue(
+            value[key], value_field, path='{0}[{1}]'.format(path, key_value))
+=======
+        getattr(message, field.name)[key_value] = _ConvertScalarFieldValue(
+            value[key], value_field, path='{0}[{1}]'.format(path, key_value)
+        )
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
 
 
 def _ConvertScalarFieldValue(value, field, path, require_str=False):
@@ -925,9 +988,14 @@ def _ConvertScalarFieldValue(value, field, path, require_str=False):
           number = int(value)
           enum_value = field.enum_type.values_by_number.get(number, None)
         except ValueError as e:
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
           # Since parsing to integer failed and lookup in values_by_name didn't
           # find this name, we have an enum string value which is unknown.
           raise EnumStringValueParseError(
+||||||| BASE
+=======
+          raise ParseError(
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
               'Invalid enum value {0} for enum type {1}'.format(
                   value, field.enum_type.full_name
               )

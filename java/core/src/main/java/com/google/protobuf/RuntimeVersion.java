@@ -31,6 +31,7 @@ public final class RuntimeVersion {
   public static final int OSS_PATCH = 3;
   public static final String OSS_SUFFIX = "-dev";
 
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
   public static final RuntimeDomain DOMAIN = OSS_DOMAIN;
   public static final int MAJOR = OSS_MAJOR;
   public static final int MINOR = OSS_MINOR;
@@ -44,6 +45,19 @@ public final class RuntimeVersion {
 
   @SuppressWarnings("NonFinalStaticField")
   static int minorWarningLoggedCount = 0;
+||||||| BASE
+  public static final RuntimeDomain DOMAIN = RuntimeDomain.PUBLIC;
+  public static final int MAJOR = 3;
+  public static final int MINOR = 26;
+  public static final int PATCH = 0;
+  public static final String SUFFIX = "-dev";
+=======
+  public static final RuntimeDomain DOMAIN = RuntimeDomain.PUBLIC;
+  public static final int MAJOR = 4;
+  public static final int MINOR = 26;
+  public static final int PATCH = 2;
+  public static final String SUFFIX = "-dev";
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
 
   private static final String VERSION_STRING = versionString(MAJOR, MINOR, PATCH, SUFFIX);
   private static final Logger logger = Logger.getLogger(RuntimeVersion.class.getName());

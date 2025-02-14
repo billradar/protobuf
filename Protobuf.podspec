@@ -5,7 +5,13 @@
 # dependent projects use the :git notation to refer to the library.
 Pod::Spec.new do |s|
   s.name     = 'Protobuf'
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
   s.version  = '3.29.3'
+||||||| BASE
+  s.version  = '3.25.0'
+=======
+  s.version  = '3.26.2'
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
   s.summary  = 'Protocol Buffers v.3 runtime library for Objective-C.'
   s.homepage = 'https://github.com/protocolbuffers/protobuf'
   s.license  = 'BSD-3-Clause'
@@ -33,9 +39,13 @@ Pod::Spec.new do |s|
   # left out, as it's an umbrella implementation file.
   s.exclude_files = 'objectivec/GPBProtocolBuffers.m'
 
+<<<<<<< HEAD   (8e7e6b Update artifact actions to v4 (#19703))
   # Now that there is a Swift source file, set a version.
   s.swift_version = '5.0'
 
+||||||| BASE
+=======
+>>>>>>> BRANCH (50e6e3 Merge "Update protobuf to 26.x" into emu-dev)
   s.resource_bundle = {
     "Protobuf_Privacy" => "PrivacyInfo.xcprivacy"
   }
