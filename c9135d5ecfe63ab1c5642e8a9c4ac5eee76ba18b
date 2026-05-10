@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8cd93d8_1abdba9c",
+        "filename": "/MERGE_LIST",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4821930
+      },
+      "writtenOn": "2026-05-10T16:03:29Z",
+      "side": 1,
+      "message": "Karen",
+      "revId": "c9135d5ecfe63ab1c5642e8a9c4ac5eee76ba18b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
