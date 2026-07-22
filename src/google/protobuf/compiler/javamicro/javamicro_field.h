@@ -63,7 +63,7 @@ class FieldGenerator {
   virtual void GenerateSerializationCode(io::Printer* printer) const = 0;
   virtual void GenerateSerializedSizeCode(io::Printer* printer) const = 0;
 
-  virtual string GetBoxedType() const = 0;
+  virtual std::string GetBoxedType() const = 0;
 
  protected:
   const Params& params_;
@@ -82,8 +82,8 @@ class FieldGeneratorMap {
 
  private:
   const Descriptor* descriptor_;
-  scoped_array<scoped_ptr<FieldGenerator> > field_generators_;
-  scoped_array<scoped_ptr<FieldGenerator> > extension_generators_;
+  std::unique_ptr<std::unique_ptr<FieldGenerator>[]> field_generators_;
+  std::unique_ptr<std::unique_ptr<FieldGenerator>[]> extension_generators_;
 
   static FieldGenerator* MakeGenerator(const FieldDescriptor* field, const Params &params);
 

@@ -47,11 +47,11 @@ enum eMultipleFiles { JAVANANO_MUL_UNSET, JAVANANO_MUL_FALSE, JAVANANO_MUL_TRUE 
 // Parameters for used by the generators
 class Params {
  public:
-  typedef map<string, string> NameMap;
-  typedef set<string> NameSet;
+  typedef std::map<std::string, std::string> NameMap;
+  typedef std::set<std::string> NameSet;
  private:
-  string empty_;
-  string base_name_;
+  std::string empty_;
+  std::string base_name_;
   eMultipleFiles override_java_multiple_files_;
   bool store_unknown_fields_;
   NameMap java_packages_;
@@ -68,10 +68,9 @@ class Params {
   bool generate_clear_;
   bool generate_clone_;
   bool generate_intdefs_;
-  bool bytes_offset_length_;
 
  public:
-  Params(const string & base_name) :
+  Params(const std::string & base_name) :
     empty_(""),
     base_name_(base_name),
     override_java_multiple_files_(JAVANANO_MUL_UNSET),
@@ -86,23 +85,22 @@ class Params {
     reftypes_primitive_enums_(false),
     generate_clear_(true),
     generate_clone_(false),
-    generate_intdefs_(false),
-    bytes_offset_length_(false) {
+    generate_intdefs_(false) {
   }
 
-  const string& base_name() const {
+  const std::string& base_name() const {
     return base_name_;
   }
 
-  bool has_java_package(const string& file_name) const {
+  bool has_java_package(const std::string& file_name) const {
     return java_packages_.find(file_name)
                         != java_packages_.end();
   }
-  void set_java_package(const string& file_name,
-      const string& java_package) {
+  void set_java_package(const std::string& file_name,
+      const std::string& java_package) {
     java_packages_[file_name] = java_package;
   }
-  const string& java_package(const string& file_name) const {
+  const std::string& java_package(const std::string& file_name) const {
     NameMap::const_iterator itr;
 
     itr = java_packages_.find(file_name);
@@ -116,15 +114,15 @@ class Params {
     return java_packages_;
   }
 
-  bool has_java_outer_classname(const string& file_name) const {
+  bool has_java_outer_classname(const std::string& file_name) const {
     return java_outer_classnames_.find(file_name)
                         != java_outer_classnames_.end();
   }
-  void set_java_outer_classname(const string& file_name,
-      const string& java_outer_classname) {
+  void set_java_outer_classname(const std::string& file_name,
+      const std::string& java_outer_classname) {
     java_outer_classnames_[file_name] = java_outer_classname;
   }
-  const string& java_outer_classname(const string& file_name) const {
+  const std::string& java_outer_classname(const std::string& file_name) const {
     NameMap::const_iterator itr;
 
     itr = java_outer_classnames_.find(file_name);
@@ -149,14 +147,14 @@ class Params {
     override_java_multiple_files_ = JAVANANO_MUL_UNSET;
   }
 
-  void set_java_multiple_files(const string& file_name, bool value) {
+  void set_java_multiple_files(const std::string& file_name, bool value) {
     if (value) {
       java_multiple_files_.insert(file_name);
     } else {
       java_multiple_files_.erase(file_name);
     }
   }
-  bool java_multiple_files(const string& file_name) const {
+  bool java_multiple_files(const std::string& file_name) const {
     switch (override_java_multiple_files_) {
       case JAVANANO_MUL_FALSE:
         return false;
@@ -250,24 +248,6 @@ class Params {
   }
   bool generate_intdefs() const {
     return generate_intdefs_;
-  }
-
-  // An advanced setting which uses buffer/offset/length tuples for each
-  // non-repeated bytes field, instead of a byte array which is serialized
-  // directly.
-  // The field is considered present iff the offset is not equal to the default
-  // value of -1; the value of the buffer has no relevance otherwise.
-  // In serialization, the [fieldName]Buffer array will be serialized starting
-  // at [fieldName]Offset and with length [fieldName]Length.
-  // In deserialization, the underlying byte array will be the same instance
-  // backing the underlying CodedInputByteBufferNano for all bytes fields, with
-  // appropriate offsets and lengths.
-  // Use with caution! This feature comes with no SLA.
-  void set_bytes_offset_length(bool value) {
-    bytes_offset_length_ = value;
-  }
-  bool bytes_offset_length() const {
-    return bytes_offset_length_;
   }
 };
 
